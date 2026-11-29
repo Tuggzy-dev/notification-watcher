@@ -3,7 +3,7 @@
   {
    "createdAt": "2026-11-24T21:56:08Z",
    "defaultBranch": "main",
-   "description": "VIctory fork for 8 GB+ NVIDIA cards: 7-8 fps on an RTX 5060 Ti (Series S profile + FSR), lower VRAM use, shader fixes. Shader help wanted. No game files.",
+   "description": "VIctory fork for 6 GB+ NVIDIA cards: 7-8 fps on an RTX 5060 Ti (Series S profile + FSR), lower VRAM use, shader fixes. Shader help wanted. No game files.",
    "foundAt": "2026-11-25T22:09:30.708Z",
    "kind": "effort",
    "language": "Rust",
