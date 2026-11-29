@@ -69,7 +69,7 @@ def describe(p, old, new):
     _, item, field = parse(p)
     name = f"{item} ({field})" if field else item
     if isinstance(old, str) and isinstance(new, str) and (len(old) > 40 or len(new) > 40):
-        return f"{name}: {word_diff(old, new)}"
+        return f"{name}\nChanged: {word_diff(old, new)}\nNow: {short(new, 160)}"
     return f"{name}: {short(old, 40)} → {short(new, 40)}"
 
 
