@@ -1,4 +1,4 @@
-import json, os, urllib.request
+import difflib, json, os, re, urllib.request
 
 URL = "https://portwatch-vi.xyz/data/tracker.json"
 STATE = "last.json"
@@ -37,13 +37,40 @@ def flatten(o, path=""):
     return out
 
 
+def parse(p):
+    m = re.match(r"^/?([^\[/]+)\[(.+?)\](.*)$", p)
+    if m:
+        section, item, rest = m.groups()
+        return section, item, rest.strip("/").replace("/", " ")
+    return "", p.lstrip("/"), ""
+
+
 def item_of(p):
     return p[: p.index("]") + 1] if "]" in p else p
 
 
-def short(v):
+def short(v, n=80):
     s = str(v)
-    return s if len(s) <= 80 else s[:77] + "..."
+    return s if len(s) <= n else s[: n - 3] + "..."
+
+
+def word_diff(a, b):
+    aw, bw = a.split(), b.split()
+    parts = []
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, aw, bw).get_opcodes():
+        if tag == "equal":
+            continue
+        o, n = " ".join(aw[i1:i2]), " ".join(bw[j1:j2])
+        parts.append(f"{o} → {n}" if o and n else (f"+ {n}" if n else f"- {o}"))
+    return short("; ".join(parts), 160)
+
+
+def describe(p, old, new):
+    _, item, field = parse(p)
+    name = f"{item} ({field})" if field else item
+    if isinstance(old, str) and isinstance(new, str) and (len(old) > 40 or len(new) > 40):
+        return f"{name}: {word_diff(old, new)}"
+    return f"{name}: {short(old, 40)} → {short(new, 40)}"
 
 
 def summarize(old, new):
@@ -52,12 +79,15 @@ def summarize(old, new):
     removed = sorted({item_of(p) for p in a if p not in b})
     changed = [p for p in b if p in a and a[p] != b[p] and item_of(p) not in added]
     lines = []
-    lines += [f"NEW: {p.lstrip('/')}" for p in added]
-    lines += [f"REMOVED: {p.lstrip('/')}" for p in removed]
-    lines += [f"{p.lstrip('/')}: {short(a[p])} -> {short(b[p])}" for p in changed]
-    if len(lines) > 15:
-        extra = len(lines) - 15
-        lines = lines[:15] + [f"...and {extra} more changes"]
+    for p in added:
+        s, i, _ = parse(p)
+        lines.append(f"NEW in {s}: {i}" if s else f"NEW: {i}")
+    for p in removed:
+        s, i, _ = parse(p)
+        lines.append(f"REMOVED from {s}: {i}" if s else f"REMOVED: {i}")
+    lines += [describe(p, a[p], b[p]) for p in changed]
+    if len(lines) > 12:
+        lines = lines[:12] + [f"...and {len(lines) - 12} more changes"]
     return lines
 
 
@@ -65,7 +95,7 @@ def notify(title, body):
     req = urllib.request.Request(
         f"https://ntfy.sh/{TOPIC}",
         data=body.encode("utf-8"),
-        headers={"Title": title, "Click": "https://portwatch-vi.xyz/"},
+        headers={"Title": title},
     )
     urllib.request.urlopen(req, timeout=30)
 
