@@ -736,7 +736,7 @@
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted NotHGM/save-garage (possible effort, substance 42)."
+   "text": "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 48)."
   },
   {
    "date": "2026-12-19",
@@ -891,12 +891,12 @@
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 84)."
+   "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
   },
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
+   "text": "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 84)."
   },
   {
    "date": "2026-12-19",
@@ -1387,7 +1387,7 @@
     "missingStatus": 451,
     "openIssues": 5,
     "pushedAt": "2026-12-16T15:58:21Z",
-    "stars": 183
+    "stars": 182
    },
    "summary": "Kelvaroq is a public Rust runtime built on VIctory and victory-fork. It adds rendering patches and measured submission improvements, and runs GTA VI through the prologue and first mission.",
    "target": "GTA VI only",
@@ -2923,7 +2923,7 @@
     "missing": false,
     "openIssues": 2,
     "pushedAt": "2026-11-27T22:38:24Z",
-    "stars": 104
+    "stars": 105
    },
    "summary": "Targets the PS5 build through AnyPS5 and will not work from leaked files, so game research is blocked. Work continues on AnyPS5 itself.",
    "target": "PS5 build",
@@ -2973,17 +2973,17 @@
    "name": "AnyXboxSeries",
    "provenOn": null,
    "readmeChangedAt": "2026-12-19",
-   "readmeSha": "1fdcc7ae0212f310101765d304283dff0e7932f603b242ed7e8e5c9ce0f8644b",
+   "readmeSha": "742d9b084bfad41ec309a8fe587db6cb9da1311a0fc32ea2d992f14d42a29b9f",
    "repo": "edupode/anyxboxseries",
    "stats": {
     "archived": false,
-    "commits7d": 13,
+    "commits7d": 14,
     "createdAt": "2026-11-20T22:59:15Z",
     "forks": 3,
     "missing": false,
     "missingStatus": 404,
     "openIssues": 1,
-    "pushedAt": "2026-12-19T00:52:39Z",
+    "pushedAt": "2026-12-19T09:37:10Z",
     "stars": 5
    },
    "summary": "GTA VI-only translation layer with a PE mapper borrowed from Xbox2Windows, an early scalar shader lifter and a sample game that tests presentation and input.",
@@ -3143,7 +3143,7 @@
     "missing": false,
     "openIssues": 3,
     "pushedAt": "2026-11-29T15:28:54Z",
-    "stars": 61
+    "stars": 62
    },
    "summary": "Rust layer with stand-in system DLLs and an early shader recompiler. GTA VI now runs to a frame loop of black frames, then the GPU hangs. Its shader path still uses stand-ins, and its stage counts don't match other projects'.",
    "target": "Any Xbox Series game",
@@ -3460,7 +3460,7 @@
    "repo": "SSTGxf/ScarlettCompat",
    "stats": {
     "archived": false,
-    "commits7d": 16,
+    "commits7d": 0,
     "createdAt": "2026-11-23T02:45:46Z",
     "forks": 2,
     "missing": false,
@@ -4619,7 +4619,7 @@
     "missing": false,
     "openIssues": 51,
     "pushedAt": "2026-12-04T11:39:17Z",
-    "stars": 236
+    "stars": 237
    },
    "summary": "General Xbox Series X|S compatibility layer for Windows with an active codebase. It has a PE loader, the start of a shader recompiler and partial D3D12.x translation. It doesn't run any commercial game yet and doesn't mention GTA VI.",
    "target": "Any Xbox Series game",
@@ -4775,11 +4775,11 @@
     "archived": false,
     "commits7d": 2,
     "createdAt": "2026-12-01T22:02:48Z",
-    "forks": 2,
+    "forks": 3,
     "missing": false,
     "openIssues": 4,
     "pushedAt": "2026-12-13T22:03:23Z",
-    "stars": 26
+    "stars": 27
    },
    "summary": "A Windows launcher and performance patch for the larp engine, aimed at weak PCs. It reports GTA VI's Xbox build reaching menus, the city and playable rooms on an RX 7600 at about 36 FPS, with logged measurements.",
    "target": "GTA VI only",
@@ -5155,7 +5155,7 @@
     "createdAt": "2026-12-03T01:14:34Z",
     "forks": 8,
     "missing": false,
-    "openIssues": 50,
+    "openIssues": 62,
     "pushedAt": "2026-12-16T11:43:07Z",
     "stars": 63
    },
@@ -5254,7 +5254,7 @@
    "name": "Blackwall",
    "provenOn": null,
    "readmeChangedAt": "2026-12-19",
-   "readmeSha": "975ebe69057c10a86e2ff5209d6c459550b02113a4c7daac860fbb598d1b10c6",
+   "readmeSha": "4543bab7f49f1f4dd2d5babd36d195e8237735d13c68249358b088d98a2489de",
    "repo": "Blackwall-xs/blackwall-core",
    "stats": {
     "archived": false,
@@ -5262,8 +5262,8 @@
     "createdAt": "2026-12-03T15:53:58Z",
     "forks": 0,
     "missing": false,
-    "openIssues": 46,
-    "pushedAt": "2026-12-19T06:17:57Z",
+    "openIssues": 52,
+    "pushedAt": "2026-12-19T11:51:20Z",
     "stars": 3
    },
    "summary": "A large C++ compatibility layer for Xbox Series games with a PE loader, GDK shims, D3D12.X translation and a shader lifter. Its README says no game runs yet. All testing uses homemade test programs.",
@@ -5369,7 +5369,7 @@
     "createdAt": "2026-12-03T01:14:34Z",
     "forks": 8,
     "missing": false,
-    "openIssues": 50,
+    "openIssues": 62,
     "pushedAt": "2026-12-16T11:43:07Z",
     "stars": 63
    },
@@ -5419,7 +5419,7 @@
    "repo": "RedLightDOWN/VIvidia",
    "stats": {
     "archived": false,
-    "commits7d": 42,
+    "commits7d": 41,
     "createdAt": "2026-11-28T11:15:29Z",
     "forks": 1,
     "missing": false,
@@ -5582,7 +5582,7 @@
     "archived": false,
     "commits7d": 100,
     "createdAt": "2026-11-29T06:08:21Z",
-    "forks": 0,
+    "forks": 1,
     "missing": false,
     "openIssues": 0,
     "pushedAt": "2026-12-19T01:18:27Z",
@@ -5940,6 +5940,13 @@
  ],
  "headlines": [
   {
+   "date": "2026-12-19T11:11:16.000Z",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVVGakxuUDdtUFpPcjdHMUVzWEE1WnhQcElleU9LU0lPQWN6MWYtTzdnVGNHd0RCQ3FxU3RBdUZUN1ktbVNsS09vckFYaUxoVUluaEZPNkU3Q0RLOUFHRUJKQnJfZWprakhudlpVMWZiQ3J0X1I0dk9oYUhQZVQ3YjEtUnplUnptc3VFSjhIbFlSMnc?oc=5",
+   "outlet": "MLQ.ai",
+   "title": "Fans used AI coding tools to get a leaked GTA VI build running on PC",
+   "via": "Google News"
+  },
+  {
    "date": "2026-12-19T06:03:00.000Z",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcjNZMFFLRVJmTjN3NmhkMlNzNEpuSmViRHRZbG11RnY3NGJGbVJ1LWlpS2Z6YmhyRHc4RFZWdEc3MmVTMmZhSFBzWHBITWp4YzdIWDFFTFV5NEVoUFVBTHRQcDlJZmNlVnAxY2RNVWdaZUhkOENud1RyUnV1VEhEaGQ5MVVraHhUc3dfVExhYjdvZ0VHSEE2WjFfSEZuMmZ4UVJfbzFJTjI2T19SZk1TSGRSX01ORE5rN25OaVN0SnFMQQ?oc=5",
    "outlet": "Notebookcheck",
@@ -5961,6 +5968,20 @@
    "via": "Google News"
   },
   {
+   "date": "2026-12-19T00:11:00.000Z",
+   "link": "https://mezha.net/eng/news/mezha-3754473343f133e7c3178492_take-two_targets_gta/",
+   "outlet": "Mezha",
+   "title": "Take-Two targets GTA 6 PC port developers with cease-and-desist notices",
+   "via": "Bing News"
+  },
+  {
+   "date": "2026-12-18T22:03:00.000Z",
+   "link": "https://shattered.io/gta-5-steam-peak-239102-gta-6-pc-release-date-uncertain-dec-15/",
+   "outlet": "shattered.io",
+   "title": "GTA 5 Steam Peak Hits 239,102 as GTA 6 PC Date Stays Open",
+   "via": "Bing News"
+  },
+  {
    "date": "2026-12-18T21:30:16.000Z",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLVZCcVBQbFFkVzViQVgxX29fcmZGUjUwZDIyODl3eXUyb0hNMUZnUUNCME9McmJUd2pIM1V3SU1obWRvME96LWVRVkRFeFRnc1VaaEJPUHRzeVhwYXJMcVg4Q1BfZU9zc3lGd2IwM3UxczVFTGt3Mko2Q3Y3OWdTanA1Ty1EZDEtdkpTYkczMGxSbDNX?oc=5",
    "outlet": "MakeUseOf",
@@ -5969,9 +5990,9 @@
   },
   {
    "date": "2026-12-18T21:17:19.000Z",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQXFmbkw2bXNsWE9qMzloYTR4bXhnMHdteXVjU2lMMXJEcFlPMWc0SmxZSHI3dHhfUDE4LWp5cGNwWHY4Y3dmaF82TWlveFJrUk9NazdNYW41ZmpCaVdvQWhrS0ZvWWI5emFoUm16TGJqTEdsNlgya2dYNE1vWW4zS19CZm9fTEJTVGgyRHhPZENrMHBxVXR1Qlc1UVdnM0JmN3dsVTQ3N05keExuR2N0Vm5jOW5wMDJOUUtwckVOSVZYOF9yZW95WXdrZXRQZjJ2RUZqSlpkeklEczhRX05jNWxHajJtLVpiQ2dRNEVzTVUzc0d4ZzRF?oc=5",
-   "outlet": "GamesRadar+",
-   "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Grand Theft Auto: Vice City Stories",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbF83djlVMjlOdl8tXzBkWWN4RHZ4VmU1ckRtU3ozT3lxVFZJX2tYYWQ1S29WX2pFY1FfbG9LcnRfNWp4OXVGc3J0NzNfU1JxdzBOWGpkdzd0UTd6XzRXT2pucU5vZDBCSDdydFEyWDJsVTloVnlnbEZqdnVKQVlGZUVmMkw?oc=5",
+   "outlet": "Yahoo Tech",
+   "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
    "via": "Google News"
   },
   {
@@ -6126,27 +6147,6 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MdEJ5SWIwTmJUd1JmM0JBVVY1QWZHb0lsNy01RERCOFpRRlliOUxfQ0VPWk9OWmg3M2Yxd0JOZjg1ZkRkUXY1SjhkWFVpdTNzZjZENGFLVG1EMUVBT3daaG9SVHdWSUtKenc?oc=5",
    "outlet": "PC Gamer",
    "title": "The first 10 GTA 6 mods we want when it comes to PC",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-17T17:04:28.000Z",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVWRPTk1adlRHbW1FS0dhWWJIcFNsNElfYnRiTUhFVWZlclVlZ2ZKOHp2bWE0el9qSHExSkgyNG9BRFltcjF3aU9leWdXUUFSQzZDQ1RvWHRPb244V01rcHNxLU5fSHBzZkpzaWNuUXZLbmFFZkN3TkZCSGhQZ0ZLWGtXWQ?oc=5",
-   "outlet": "NoobFeed",
-   "title": "GTA 6 Runs on SteamOS as EA Javelin Anti-Cheat Support Approaches",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-17T16:32:36.000Z",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXlWWGZQYlBWeWRQcXU1bnBLM2JPNGlqY1lMT1JPS09uWG1wVjl1bmFCbEZsUF9GdlJNNkVpT0VfUVM4a0FMdWwyOV9obFBPZkRXMjBobklfdEVMS0V0UW90LWhyVFJQYkx4NkViTUhaakxKWkp0a0tuTFU2UDNoZW1fZ0cwc1FxNWZLMUlLUzJhLXBFWTNv?oc=5",
-   "outlet": "VideoCardz.com",
-   "title": "GTA VI is now playable on PC with a 10-year-old GeForce GTX 1060",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-17T16:27:25.000Z",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUEg0WjFybmdCSEp0emFsVGpsUDJ0V1Y5NDlodEptVDdwU3huclpCTnpHc0w2RmE5Umo1SEVhbVN2bFlaV2pFTTFWSVhjM1JHSlFfZ292emp2blNJeGlsaGFRcWpWUWE3c2ZtYUp0bjNBekNWNXpQVU8xSkpURVZZVWhlcUpYM215WjdNTHZBZGRYUExUSkc5QjB6dmQ5YXFCd1p4UTY0U29laGNzbHBFc2U5TklpblhCWldzR1RIZjRicnoxZUJiVE5FTQ?oc=5",
-   "outlet": "PC Guide",
-   "title": "GTA 6 unofficial PC port gets a new update claiming up to 13% better performance and 92% fewer stutters",
    "via": "Google News"
   }
  ],
@@ -7577,11 +7577,11 @@
    "gta 6 emulator",
    "xbox series emulator"
   ],
-  "lastDmcaCheck": "2026-12-19T06:17:20.935Z",
+  "lastDmcaCheck": "2026-12-19T12:17:29.590Z",
   "lastEditorRun": "2026-11-26T09:13:40.493Z",
-  "lastNewsRun": "2026-12-18T21:22:16.341Z",
-  "lastRun": "2026-12-19T06:17:20.935Z",
-  "lastSummary": "48 refreshed, 1 READMEs changed, 157 new candidates, 0 flagged, 11 reviewed by Claude.",
+  "lastNewsRun": "2026-12-19T09:21:38.761Z",
+  "lastRun": "2026-12-19T12:17:29.590Z",
+  "lastSummary": "48 refreshed, 2 READMEs changed, 157 new candidates, 0 flagged, 10 reviewed by Claude.",
   "queries": [
    "scarlett xbox created:>={since}",
    "xbox series windows created:>={since}",
@@ -7648,8 +7648,8 @@
    "name": "SixNG",
    "repo": "holdmysocks/SixNG",
    "stats": {
-    "pushedAt": "2026-12-19T03:41:44Z",
-    "stars": 205
+    "pushedAt": "2026-12-19T10:02:47Z",
+    "stars": 207
    }
   },
   {
@@ -7721,7 +7721,7 @@
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "stats": {
     "pushedAt": "2026-12-17T21:36:10Z",
-    "stars": 1260
+    "stars": 1262
    }
   },
   {
@@ -7853,7 +7853,7 @@
    "repo": "openragee/openrage",
    "stats": {
     "pushedAt": "2026-12-08T05:12:13Z",
-    "stars": 54
+    "stars": 55
    }
   },
   {
@@ -7863,7 +7863,7 @@
    "repo": "ragetools/openrage",
    "stats": {
     "pushedAt": "2026-12-08T05:12:13Z",
-    "stars": 54
+    "stars": 55
    }
   },
   {
@@ -7877,5 +7877,5 @@
    }
   }
  ],
- "updated": "2026-12-19T06:17:20.935Z"
+ "updated": "2026-12-19T12:17:29.590Z"
 }
