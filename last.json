@@ -736,12 +736,27 @@
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted aashiqkhan9568-ctrl/project-leonida-gta-vi-port (possible effort, substance 67)."
+   "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 50)."
   },
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted bobcatchris/PengVIn-for-RDNA1 (possible effort, substance 42)."
+   "text": "Scout spotted NotHGM/save-garage (possible effort, substance 42)."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "new",
+   "text": "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 48)."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "new",
+   "text": "Scout spotted rxrevrxrev-maker/GodAmmoVI (possible effort, substance 44)."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "new",
+   "text": "Scout spotted pitchlakestudiostt/TriniM (possible effort, substance 45)."
   },
   {
    "date": "2026-12-19",
@@ -761,11 +776,6 @@
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 73)."
-  },
-  {
-   "date": "2026-12-19",
-   "kind": "new",
    "text": "Scout spotted WERFESR/PANDIK-WERFESR-SHADDER (possible effort, substance 85)."
   },
   {
@@ -776,27 +786,17 @@
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted viper-mods/mod-hostage-shield (possible effort, substance 37)."
-  },
-  {
-   "date": "2026-12-19",
-   "kind": "new",
-   "text": "Scout spotted KryVex404/XBOX-Inspector-v0.5.0 (possible effort, substance 52)."
-  },
-  {
-   "date": "2026-12-19",
-   "kind": "new",
    "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
   },
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
+   "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
   },
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
+   "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83)."
   },
   {
    "date": "2026-12-19",
@@ -881,6 +881,11 @@
   {
    "date": "2026-12-19",
    "kind": "new",
+   "text": "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 64)."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "new",
    "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
   },
   {
@@ -902,11 +907,6 @@
    "date": "2026-12-19",
    "kind": "new",
    "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 75)."
-  },
-  {
-   "date": "2026-12-19",
-   "kind": "new",
-   "text": "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 63)."
   },
   {
    "date": "2026-12-19",
@@ -2202,7 +2202,7 @@
     "missing": false,
     "openIssues": 54,
     "pushedAt": "2026-11-25T13:47:56Z",
-    "stars": 1808
+    "stars": 1809
    },
    "summary": "Rust runtime that runs dumped Xbox Series builds as normal Windows processes, continuing the TomBox project. It reports Trackmania races driving at about 60 fps and Terraria reaching its world, plus Fortnite's lobby. Self-reported.",
    "target": "Any Xbox Series game",
@@ -2977,13 +2977,13 @@
    "repo": "edupode/anyxboxseries",
    "stats": {
     "archived": false,
-    "commits7d": 15,
+    "commits7d": 16,
     "createdAt": "2026-11-20T22:59:15Z",
     "forks": 3,
     "missing": false,
     "missingStatus": 404,
     "openIssues": 1,
-    "pushedAt": "2026-12-19T15:09:44Z",
+    "pushedAt": "2026-12-19T19:16:26Z",
     "stars": 5
    },
    "summary": "GTA VI-only translation layer with a PE mapper borrowed from Xbox2Windows, an early scalar shader lifter and a sample game that tests presentation and input.",
@@ -5151,13 +5151,13 @@
    "repo": "VictoryX-dev/Revive",
    "stats": {
     "archived": false,
-    "commits7d": 55,
+    "commits7d": 51,
     "createdAt": "2026-12-03T01:14:34Z",
     "forks": 8,
     "missing": false,
-    "openIssues": 74,
+    "openIssues": 79,
     "pushedAt": "2026-12-16T11:43:07Z",
-    "stars": 63
+    "stars": 64
    },
    "summary": "Rust compatibility runtime forked from VIctory. It runs console x86-64 code natively and translates D3D12.X to PC D3D12. Reports in-world gameplay benchmarks (driving, flying, shooting) averaging 38.4 FPS on an RX 9070 XT.",
    "target": "GTA VI first",
@@ -5254,7 +5254,7 @@
    "name": "Blackwall",
    "provenOn": null,
    "readmeChangedAt": "2026-12-19",
-   "readmeSha": "497551fbfa6c91551df7157d7508f39ac8a9f48b3f0ee1c176deefcebacc0478",
+   "readmeSha": "26fc83849b9044d3f4006105120fe321b2631e1c4ece873e7ebe916da5e7127a",
    "repo": "Blackwall-xs/blackwall-core",
    "stats": {
     "archived": false,
@@ -5262,8 +5262,8 @@
     "createdAt": "2026-12-03T15:53:58Z",
     "forks": 0,
     "missing": false,
-    "openIssues": 49,
-    "pushedAt": "2026-12-19T18:16:57Z",
+    "openIssues": 41,
+    "pushedAt": "2026-12-19T21:10:23Z",
     "stars": 3
    },
    "summary": "A large C++ compatibility layer for Xbox Series games with a PE loader, GDK shims, D3D12.X translation and a shader lifter. Its README says no game runs yet. All testing uses homemade test programs.",
@@ -5365,13 +5365,13 @@
    "repo": "VictoryX-dev/Revive",
    "stats": {
     "archived": false,
-    "commits7d": 55,
+    "commits7d": 51,
     "createdAt": "2026-12-03T01:14:34Z",
     "forks": 8,
     "missing": false,
-    "openIssues": 74,
+    "openIssues": 79,
     "pushedAt": "2026-12-16T11:43:07Z",
-    "stars": 63
+    "stars": 64
    },
    "summary": "Fork of VIctory that runs the game's own x86-64 code on Windows and translates Xbox graphics to D3D12. It reports gameplay benchmarks (on foot, driving, flying) with ray tracing and FSR, measured on a single PC.",
    "target": "GTA VI first",
@@ -6129,6 +6129,13 @@
    "via": "Google News"
   },
   {
+   "date": "2026-12-18T08:42:38.000Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSEE5UjVoaUdvTDNzMUx5NHlBa0RzV1pWaTEyQkJ6b1FWdXV0YnljWlFkTmE1THR6WnlEd0cyaHl4MFpBQ3NzSFVzYUROa2t4QXVDNExvOVh2NGt2R1BsSjBhd3VFd05VLW5nUko2M05oUGdleWxZQmIzR3lyVHhCbnJaZjhKR2FkLWlpQm1VemEtYWZDdkVxeTl4MA?oc=5",
+   "outlet": "EGW.News",
+   "title": "GTA 6 PC Could Release February\u2013March 2027 as Sony Plans DualSense for Windows",
+   "via": "Google News"
+  },
+  {
    "date": "2026-12-18T07:18:10.000Z",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DSTNRejdWSWR2Y0pPb3FGYjhLaTNZbF9DRGV4Q2FvRDlXTTRRLXJFLS1jeGF3Q0JXYVlibDVWRlFJUGxwWk9HQVJmRmZ2Q2ROSTcxSzlJN3A0bmRTVm9Ld2FCZFJvd2FEYTBwWnVZYlk2cXBjN2U3VG53?oc=5",
    "outlet": "space4games",
@@ -6140,13 +6147,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONjdyODdsdkFqcC1ZckxXQ2dqY2NxLTFZaUV0Qk03eXdGRzZ2Nlp5UWJGc0hGZ1VIanJQUnFFNHlJTmZQczA4MG1aQUoyTTVQWHZkQjU0ZkY2d2k2VmdiTl8yamduTzFhZU5BbTFSZEdvR0Y5VTA4UXc1aWZ2c2lzTERNUGFRVjhid2RUbEgtcjY?oc=5",
    "outlet": "destroy all fanboys!",
    "title": "Nexus Mods Opens GTA 6 Hub and Warns Off PC Ports",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-18T02:16:00.000Z",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVEMyaEtlQXI3QUNIc01pZW1tU2JpTVEyZWZGWEFnZUIzRjBYTUtTdVdVTEtnM0dfS3E3Wl9HaGxHd3l1dFhzV3lPZWRla2xfdWtCRHZDQXV3MnRVMlY5dnVWZWNMZGdmUXIwMlpZaGlvWUFHeGpDVFhrNFpQWU02eFRVZGszZU11Y183bEdDX244blNwYlpkbW5FTE5ZNlJSRTA2OWRJSElNdWhEZDRwQVljUEZxajRWemJ4dw?oc=5",
-   "outlet": "Notebookcheck",
-   "title": "DualSense PC marketing rumored to launch with GTA 6 port release in Q1 2027",
    "via": "Google News"
   }
  ],
@@ -7577,11 +7577,11 @@
    "gta 6 emulator",
    "xbox series emulator"
   ],
-  "lastDmcaCheck": "2026-12-19T18:17:26.785Z",
+  "lastDmcaCheck": "2026-12-19T21:17:15.225Z",
   "lastEditorRun": "2026-11-26T09:13:40.493Z",
-  "lastNewsRun": "2026-12-19T09:21:38.761Z",
-  "lastRun": "2026-12-19T18:17:26.785Z",
-  "lastSummary": "48 refreshed, 1 READMEs changed, 159 new candidates, 0 flagged, 11 reviewed by Claude.",
+  "lastNewsRun": "2026-12-19T21:21:47.854Z",
+  "lastRun": "2026-12-19T21:17:15.225Z",
+  "lastSummary": "48 refreshed, 1 READMEs changed, 156 new candidates, 0 flagged, 11 reviewed by Claude, 0 news stories.",
   "queries": [
    "scarlett xbox created:>={since}",
    "xbox series windows created:>={since}",
@@ -7648,7 +7648,7 @@
    "name": "SixNG",
    "repo": "holdmysocks/SixNG",
    "stats": {
-    "pushedAt": "2026-12-19T10:02:47Z",
+    "pushedAt": "2026-12-19T21:08:31Z",
     "stars": 208
    }
   },
@@ -7700,7 +7700,7 @@
    "repo": "woreksami/ttpf-studio",
    "stats": {
     "pushedAt": "2026-11-23T11:06:22Z",
-    "stars": 25
+    "stars": 26
    }
   },
   {
@@ -7721,7 +7721,7 @@
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "stats": {
     "pushedAt": "2026-12-19T17:47:39Z",
-    "stars": 1266
+    "stars": 1267
    }
   },
   {
@@ -7877,5 +7877,5 @@
    }
   }
  ],
- "updated": "2026-12-19T18:17:26.785Z"
+ "updated": "2026-12-19T21:17:15.225Z"
 }
