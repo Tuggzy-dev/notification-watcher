@@ -169,7 +169,7 @@
    "sources": [
     "GitHub search"
    ],
-   "stars": 10,
+   "stars": 11,
    "status": "new",
    "substance": 90
   },
@@ -736,6 +736,11 @@
   {
    "date": "2026-12-19",
    "kind": "new",
+   "text": "Scout spotted bobcatchris/PengVIn-for-RDNA1 (possible effort, substance 42)."
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "new",
    "text": "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 48)."
   },
   {
@@ -791,17 +796,12 @@
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 50)."
+   "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
   },
   {
    "date": "2026-12-19",
    "kind": "new",
    "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
-  },
-  {
-   "date": "2026-12-19",
-   "kind": "new",
-   "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
   },
   {
    "date": "2026-12-19",
@@ -916,7 +916,7 @@
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 66)."
+   "text": "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 64)."
   },
   {
    "date": "2026-12-19",
@@ -976,12 +976,12 @@
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
+   "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
   },
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
+   "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
   },
   {
    "date": "2026-12-19",
@@ -991,7 +991,7 @@
   {
    "date": "2026-12-19",
    "kind": "new",
-   "text": "Scout spotted Clascheurduturfu/xodus-windows-import (possible effort, substance 54)."
+   "text": "Scout spotted Clascheurduturfu/xodus-windows-import (possible effort, substance 53)."
   },
   {
    "date": "2026-12-19",
@@ -1387,7 +1387,7 @@
     "missingStatus": 451,
     "openIssues": 5,
     "pushedAt": "2026-12-16T15:58:21Z",
-    "stars": 182
+    "stars": 186
    },
    "summary": "Kelvaroq is a public Rust runtime built on VIctory and victory-fork. It adds rendering patches and measured submission improvements, and runs GTA VI through the prologue and first mission.",
    "target": "GTA VI only",
@@ -2202,7 +2202,7 @@
     "missing": false,
     "openIssues": 54,
     "pushedAt": "2026-11-25T13:47:56Z",
-    "stars": 1809
+    "stars": 1808
    },
    "summary": "Rust runtime that runs dumped Xbox Series builds as normal Windows processes, continuing the TomBox project. It reports Trackmania races driving at about 60 fps and Terraria reaching its world, plus Fortnite's lobby. Self-reported.",
    "target": "Any Xbox Series game",
@@ -2977,13 +2977,13 @@
    "repo": "edupode/anyxboxseries",
    "stats": {
     "archived": false,
-    "commits7d": 14,
+    "commits7d": 15,
     "createdAt": "2026-11-20T22:59:15Z",
     "forks": 3,
     "missing": false,
     "missingStatus": 404,
     "openIssues": 1,
-    "pushedAt": "2026-12-19T09:37:10Z",
+    "pushedAt": "2026-12-19T15:09:44Z",
     "stars": 5
    },
    "summary": "GTA VI-only translation layer with a PE mapper borrowed from Xbox2Windows, an early scalar shader lifter and a sample game that tests presentation and input.",
@@ -5151,11 +5151,11 @@
    "repo": "VictoryX-dev/Revive",
    "stats": {
     "archived": false,
-    "commits7d": 56,
+    "commits7d": 55,
     "createdAt": "2026-12-03T01:14:34Z",
     "forks": 8,
     "missing": false,
-    "openIssues": 62,
+    "openIssues": 68,
     "pushedAt": "2026-12-16T11:43:07Z",
     "stars": 63
    },
@@ -5262,8 +5262,8 @@
     "createdAt": "2026-12-03T15:53:58Z",
     "forks": 0,
     "missing": false,
-    "openIssues": 52,
-    "pushedAt": "2026-12-19T11:51:20Z",
+    "openIssues": 50,
+    "pushedAt": "2026-12-19T15:15:30Z",
     "stars": 3
    },
    "summary": "A large C++ compatibility layer for Xbox Series games with a PE loader, GDK shims, D3D12.X translation and a shader lifter. Its README says no game runs yet. All testing uses homemade test programs.",
@@ -5365,11 +5365,11 @@
    "repo": "VictoryX-dev/Revive",
    "stats": {
     "archived": false,
-    "commits7d": 56,
+    "commits7d": 55,
     "createdAt": "2026-12-03T01:14:34Z",
     "forks": 8,
     "missing": false,
-    "openIssues": 62,
+    "openIssues": 68,
     "pushedAt": "2026-12-16T11:43:07Z",
     "stars": 63
    },
@@ -5419,12 +5419,12 @@
    "repo": "RedLightDOWN/VIvidia",
    "stats": {
     "archived": false,
-    "commits7d": 41,
+    "commits7d": 42,
     "createdAt": "2026-11-28T11:15:29Z",
     "forks": 1,
     "missing": false,
     "openIssues": 2,
-    "pushedAt": "2026-12-18T16:13:30Z",
+    "pushedAt": "2026-12-19T14:01:52Z",
     "stars": 10
    },
    "summary": "Rust compatibility layer for Xbox Series executables on Windows D3D12, with a loader, console runtime stubs and an RDNA2-to-DXIL shader recompiler. It posts city-scene benchmarks but never names the game being run.",
@@ -5940,6 +5940,20 @@
  ],
  "headlines": [
   {
+   "date": "2026-12-19T14:38:06.000Z",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSXhDMDlMZk5hYzVaU2p3a2NzRXVmZ2hXeTV4cENiS25sYXNrbnVGVHh0RG5XUHVEbWRENXdXT0N0NzZodmtQSEVMdDNOeFY5TmJXYnN4YWVwbi1FTW9Ddm9ZVjBKZTBPS0tOV3l2Sm1HbG5Rc0F4aGU2eWJKVm0ydktrZ1JWWllGcG8tZktWNE1ZcWFwSnRjM0RFYjMwdDhodUJrbHd3aERzbkJla2VIRHZwenZPVmJaeGZJWktrZzZwODVCYXplRUpfcFotcUY0algza1kyYnhwMjJoYnc?oc=5",
+   "outlet": "The FPS Review",
+   "title": "The FPS Review Weekender: GTA 6 on PC Could Be Rough for Ryzen 5 3600 Owners, Plus 9 More Hardware Reviews",
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-19T14:20:44.000Z",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQzZlWFdDdGVNaE9UcHJVTzh3a3Rqb0FpTzhodkFHZ3paQXRlRjF6dlBaemI4R0g1dG9TeFNCd3lRbWdBdGNmc1NNc1RNTDRVeWk4cVNSTVViZXUyMUtUeWRqWE1vT1BkVExWSmFzZDc0UEhjMjVPX0xVQjNJOHJGOWtwRVZKdHNaVnYzbEk4UDhueWx3dXpOSmZlSQ?oc=5",
+   "outlet": "EGW.News",
+   "title": "GTA 6 PC Mods Bring Chaos Mode and Black Holes",
+   "via": "Google News"
+  },
+  {
    "date": "2026-12-19T11:11:16.000Z",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVVGakxuUDdtUFpPcjdHMUVzWEE1WnhQcElleU9LU0lPQWN6MWYtTzdnVGNHd0RCQ3FxU3RBdUZUN1ktbVNsS09vckFYaUxoVUluaEZPNkU3Q0RLOUFHRUJKQnJfZWprakhudlpVMWZiQ3J0X1I0dk9oYUhQZVQ3YjEtUnplUnptc3VFSjhIbFlSMnc?oc=5",
    "outlet": "MLQ.ai",
@@ -6101,10 +6115,17 @@
    "via": "Google News"
   },
   {
-   "date": "2026-12-18T01:30:00.000Z",
+   "date": "2026-12-18T01:36:45.000Z",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQUFFckphMFJqejhqbTBodkdWc1hXb1FLUVBfcm9KSE93SVhwUkN5UHhMaWJDTDlsNGRoUzY2UDRfUmw3X3BtNFlxM3l5aXNBNG01WmVJVGVaZlpuVjB4SVNIYzY2UEZhamNINnhabGVIdXNMNWNIb3NhTjlpU2kyZGRqMWFNZzU4QkszN1liR2E2MWZGLWgtQUJ3T2Q5bUd5d2o2M0ozdS1OT2NiZkdNb9IBtgFBVV95cUxQYVBXQWZTZl9wYVN3S28tQ0tRQjRvNC13M2RlbmRwdzFFZlpXRk9CQ3d0VDNYRUh5WmhlbVMtbHZ5ZXJxbmZ4MHpwZ3VvdlFXMGE4em8wUUV1azdBanBJeExtUnczQnpXWGo2d05RQzJEeGJoZDJqblRwTUd5YS1YelN1Z1lDdVFiRHlwMUNkemx0QmdWTzk4SFprMThGcU96ellBaWNaWDhiSWtVeFByTTRqRkhPZw?oc=5",
    "outlet": "Sports Gamers Online",
    "title": "Players Are Already Running GTA 6 on PC. Here\u2019s What\u2019s Actually Happening",
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-18T01:36:45.000Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEtPSWRoSXRNaUgwbG02cnlmc2VxbENCel8yeWgyTGI5bXJBZHJKN2pQU1pwWExWTXZnWkV5T1BIamlSdFhZTDlSLXIzUWlFa1VjbDhYXzViVEZzMjlXR0R3YUtOY1ZOX3FsV3k4aU9IWEt4STljSW1weXNFYjctSWtHOUlTa18xSGhmRFd6c0ZEd0loeUZwY1VqSjMwVXhZb3dJd0RoeGVBTnR5OXfSAbMBQVVfeXFMUGVnVm9hRzJCV0MxSWNuNkN3Wk40ZmVad2pvLXpBUElNalAwMkFacTQtYzd0ZEdDNC1tZWxKTjBIUFVpYVZkTmQwdWZDUG5NWWJfUGZhQzljejhhZDAtU3ZuOUNMM0tfZ1otUXRza2xGTjlYNC1zS3RfbjB1Y1YwUVFjUXM5aG01QWhUaWo2dXVCQzlBZ1loZ2loQnZ0TWc0LWJqSGd4TlhsUG95Q1MyekNzV00?oc=5",
+   "outlet": "Sports Gamers Online",
+   "title": "How Players Are Running GTA 6 on PC!",
    "via": "Google News"
   },
   {
@@ -6126,27 +6147,6 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MZXpOZE03LVpyTTh3ZHBsXzNZNGtRb2sxUWhPakVJNS15SFVqZXlScmMzTGNoLTdneUxORXN0WGw4MkdOWnNoQkZsNktmSExmejRPYmhvZ2ttMmxhZ3NBNENlOA?oc=5",
    "outlet": "Vocal",
    "title": "When is GTA 6 Coming to PC?",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-17T21:53:28.000Z",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FdjRzU3VSSGNJeFZqZm5sSUdja3M4MTBjSXpfSWltek10aTl5el82V2dKZ2pFY2xQcF9mRnQwdldYQzRIQ2FMX01zdUQ3WUVEUEdTV3lR?oc=5",
-   "outlet": "Insider Gaming",
-   "title": "Best GTA 6 Mods on PS5, XBOX & PC",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-17T20:31:39.000Z",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkxSNjluSndZa0hLZE5udDlUcFp6ejN2SDR3ZE5DSnNYOVZtbHBhT3NfcDJZWHY5aEozX243QkEwb2IxbUQwQVhueXV5NG5IYlF1alM0dzRqLURJRnVlZmctQzE1WGJITTR5WnJtNHZRNUhNT2NwUEJJTWs2VUVBSFdnUnd0ZEFfZ0ZiZzdiRUtzOVRqa0RUUU5XZzJVUzZySFhFMXhVT3VIXzdrZXdFZEJR?oc=5",
-   "outlet": "GTA BOOM",
-   "title": "The GTA 6 Hub Is Open on Nexus Mods With Vortex Support Planned for PC",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-17T19:28:13.000Z",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MdEJ5SWIwTmJUd1JmM0JBVVY1QWZHb0lsNy01RERCOFpRRlliOUxfQ0VPWk9OWmg3M2Yxd0JOZjg1ZkRkUXY1SjhkWFVpdTNzZjZENGFLVG1EMUVBT3daaG9SVHdWSUtKenc?oc=5",
-   "outlet": "PC Gamer",
-   "title": "The first 10 GTA 6 mods we want when it comes to PC",
    "via": "Google News"
   }
  ],
@@ -7577,11 +7577,11 @@
    "gta 6 emulator",
    "xbox series emulator"
   ],
-  "lastDmcaCheck": "2026-12-19T12:17:29.590Z",
+  "lastDmcaCheck": "2026-12-19T15:17:29.521Z",
   "lastEditorRun": "2026-11-26T09:13:40.493Z",
   "lastNewsRun": "2026-12-19T09:21:38.761Z",
-  "lastRun": "2026-12-19T12:17:29.590Z",
-  "lastSummary": "48 refreshed, 2 READMEs changed, 157 new candidates, 0 flagged, 10 reviewed by Claude.",
+  "lastRun": "2026-12-19T15:17:29.521Z",
+  "lastSummary": "48 refreshed, 0 READMEs changed, 160 new candidates, 0 flagged, 12 reviewed by Claude.",
   "queries": [
    "scarlett xbox created:>={since}",
    "xbox series windows created:>={since}",
@@ -7649,7 +7649,7 @@
    "repo": "holdmysocks/SixNG",
    "stats": {
     "pushedAt": "2026-12-19T10:02:47Z",
-    "stars": 207
+    "stars": 208
    }
   },
   {
@@ -7721,7 +7721,7 @@
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "stats": {
     "pushedAt": "2026-12-17T21:36:10Z",
-    "stars": 1262
+    "stars": 1266
    }
   },
   {
@@ -7853,7 +7853,7 @@
    "repo": "openragee/openrage",
    "stats": {
     "pushedAt": "2026-12-08T05:12:13Z",
-    "stars": 55
+    "stars": 56
    }
   },
   {
@@ -7863,7 +7863,7 @@
    "repo": "ragetools/openrage",
    "stats": {
     "pushedAt": "2026-12-08T05:12:13Z",
-    "stars": 55
+    "stars": 56
    }
   },
   {
@@ -7877,5 +7877,5 @@
    }
   }
  ],
- "updated": "2026-12-19T12:17:29.590Z"
+ "updated": "2026-12-19T15:17:29.521Z"
 }
