@@ -76,6 +76,31 @@
    "substance": 98
   },
   {
+   "createdAt": "2026-12-15T16:03:20Z",
+   "defaultBranch": "main",
+   "description": "PAND\u0130K: GTA VI Xbox Series (GDK) compatibility layer for Windows PC, built on larp. d3d12_xs to D3D12, RDNA2 shader recompiler, DLSS/FSR/XeSS frame generation, F4 menu, PANDIK launcher. Ships no game data.",
+   "foundAt": "2026-12-20T12:17:30.020Z",
+   "kind": "effort",
+   "language": "HLSL",
+   "links": [],
+   "name": "PANDIK-WERFESR-SHADDER",
+   "pushedAt": "2026-12-20T11:36:28Z",
+   "repo": "WERFESR/PANDIK-WERFESR-SHADDER",
+   "signals": [
+    "HLSL",
+    "26 technical terms",
+    "status table",
+    "tests",
+    "13 commits/7d"
+   ],
+   "sources": [
+    "GitHub search"
+   ],
+   "stars": 2,
+   "status": "new",
+   "substance": 96
+  },
+  {
    "createdAt": "2026-12-16T19:41:26Z",
    "defaultBranch": "main",
    "description": "Clean-room open-source Xbox Series X|S (Gen9) emulator \u2014 portable, cross-platform, powered by Vulkan 1.3 & Gantry.",
@@ -152,7 +177,7 @@
   {
    "createdAt": "2026-12-10T21:42:51Z",
    "defaultBranch": "main",
-   "description": "Legend - Fidelity first. Portable all-in-one launcher & compatibility layer for Windows & Linux (NVIDIA, AMD, Arc). Full visuals, smooth pacing, fast shader compile, 8 GB+ ready. GPL-3.0, no game files.",
+   "description": "Legend - Fidelity first. Portable all-in-one launcher & compatibility layer for Windows & Linux (NVIDIA, AMD, Arc). Full visuals, smooth pacing, fast shader compile, 8 GB+ ready. GPL-3.0, no game files. portwatch-verify-heloqa9m8vso",
    "foundAt": "2026-12-11T21:17:12.380Z",
    "kind": "effort",
    "language": "HLSL",
@@ -169,7 +194,7 @@
    "sources": [
     "GitHub search"
    ],
-   "stars": 11,
+   "stars": 12,
    "status": "new",
    "substance": 90
   },
@@ -586,6 +611,30 @@
    "substance": 89
   },
   {
+   "createdAt": "2026-12-15T15:00:27Z",
+   "defaultBranch": "main",
+   "description": "ViceCore \u2014 Open-source Windows x64 Xbox Series (Scarlett) GDK & D3D12 compatibility layer and launcher (GPL-3.0).",
+   "foundAt": "2026-12-20T15:17:02.683Z",
+   "kind": "effort",
+   "language": "HLSL",
+   "links": [],
+   "name": "ViceCore",
+   "pushedAt": "2026-12-17T13:08:54Z",
+   "repo": "vicecore1/ViceCore",
+   "signals": [
+    "HLSL",
+    "17 technical terms",
+    "tests",
+    "13 commits/7d"
+   ],
+   "sources": [
+    "GitHub search"
+   ],
+   "stars": 1,
+   "status": "new",
+   "substance": 88
+  },
+  {
    "createdAt": "2026-12-06T15:03:06Z",
    "defaultBranch": "main",
    "description": "Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12) from files the user supplies. GPL-3.0-or-later; origins in NOTICE.",
@@ -681,58 +730,29 @@
    "stars": 1,
    "status": "new",
    "substance": 87
-  },
-  {
-   "createdAt": "2026-12-13T13:51:21Z",
-   "defaultBranch": "main",
-   "description": "STRADOS - a performance fork of LarpCity (Xbox Series compatibility layer) for lower frame times on Windows. Engineering by ST-OS with DeepSeek V4.1 Flash Free in OpenCode.",
-   "foundAt": "2026-12-13T15:17:30.097Z",
-   "kind": "effort",
-   "language": "HLSL",
-   "links": [],
-   "name": "STRADOS",
-   "pushedAt": "2026-12-14T18:27:01Z",
-   "repo": "ST-OS/STRADOS",
-   "signals": [
-    "HLSL",
-    "9 technical terms",
-    "tests",
-    "100+ commits/7d"
-   ],
-   "sources": [
-    "GitHub search"
-   ],
-   "stars": 1,
-   "status": "new",
-   "substance": 87
-  },
-  {
-   "createdAt": "2026-12-15T15:00:27Z",
-   "defaultBranch": "main",
-   "description": "ViceCore \u2014 Open-source Windows x64 Xbox Series (Scarlett) GDK & D3D12 compatibility layer and launcher (GPL-3.0).",
-   "foundAt": "2026-12-15T18:17:29.890Z",
-   "kind": "effort",
-   "language": "HLSL",
-   "links": [],
-   "name": "ViceCore",
-   "pushedAt": "2026-12-15T15:44:09Z",
-   "repo": "vicecore1/ViceCore",
-   "signals": [
-    "HLSL",
-    "23 technical terms",
-    "status table",
-    "tests",
-    "4 commits/7d"
-   ],
-   "sources": [
-    "GitHub search"
-   ],
-   "stars": 0,
-   "status": "new",
-   "substance": 87
   }
  ],
  "changes": [
+  {
+   "date": "2026-12-20",
+   "kind": "new",
+   "text": "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 73)."
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "new",
+   "text": "Scout spotted viper-mods/mod-hostage-shield (possible effort, substance 36)."
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "new",
+   "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 50)."
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "new",
+   "text": "Scout spotted NotHGM/save-garage (possible effort, substance 42)."
+  },
   {
    "date": "2026-12-20",
    "kind": "new",
@@ -761,32 +781,17 @@
   {
    "date": "2026-12-20",
    "kind": "new",
-   "text": "Scout spotted WERFESR/PANDIK-WERFESR-SHADDER (possible effort, substance 85)."
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "new",
-   "text": "Scout spotted ProjectReCity/ProjectReCity (possible effort, substance 66)."
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "new",
-   "text": "Scout spotted KryVex404/XBOX-Inspector-v0.5.0 (possible effort, substance 52)."
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "new",
    "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
   },
   {
    "date": "2026-12-20",
    "kind": "new",
-   "text": "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 37)."
+   "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
   },
   {
    "date": "2026-12-20",
    "kind": "new",
-   "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
+   "text": "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 37)."
   },
   {
    "date": "2026-12-20",
@@ -806,7 +811,7 @@
   {
    "date": "2026-12-20",
    "kind": "new",
-   "text": "Scout spotted Ramoniet/flask-gta6-dealership-portal (possible effort, substance 53)."
+   "text": "Scout spotted Ramoniet/flask-gta6-dealership-portal (possible effort, substance 41)."
   },
   {
    "date": "2026-12-20",
@@ -836,7 +841,7 @@
   {
    "date": "2026-12-20",
    "kind": "new",
-   "text": "Scout spotted Alekesiii/JLVI (possible effort, substance 72)."
+   "text": "Scout spotted Alekesiii/JLVI (possible effort, substance 71)."
   },
   {
    "date": "2026-12-20",
@@ -881,6 +886,16 @@
   {
    "date": "2026-12-20",
    "kind": "new",
+   "text": "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 64)."
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "new",
+   "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "new",
    "text": "Scout spotted Princemachiavelli/nix-vodka (possible effort, substance 49)."
   },
   {
@@ -891,17 +906,7 @@
   {
    "date": "2026-12-20",
    "kind": "new",
-   "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "new",
    "text": "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 84)."
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "new",
-   "text": "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 62)."
   },
   {
    "date": "2026-12-20",
@@ -917,11 +922,6 @@
    "date": "2026-12-20",
    "kind": "new",
    "text": "Scout spotted iaguu/leonida-linux (possible effort, substance 81)."
-  },
-  {
-   "date": "2026-12-20",
-   "kind": "new",
-   "text": "Scout spotted LuiSxMendoza/GTA-VI-PORT-DX12 (possible effort, substance 65)."
   },
   {
    "date": "2026-12-20",
@@ -2983,7 +2983,7 @@
     "missing": false,
     "missingStatus": 404,
     "openIssues": 1,
-    "pushedAt": "2026-12-20T05:36:44Z",
+    "pushedAt": "2026-12-20T12:49:53Z",
     "stars": 5
    },
    "summary": "GTA VI-only translation layer with a PE mapper borrowed from Xbox2Windows, an early scalar shader lifter and a sample game that tests presentation and input.",
@@ -3910,13 +3910,13 @@
    "repo": "Linox-IDK/LNX-xsp",
    "stats": {
     "archived": false,
-    "commits7d": 19,
+    "commits7d": 17,
     "createdAt": "2026-11-24T21:56:08Z",
     "forks": 3,
     "missing": false,
     "openIssues": 2,
     "pushedAt": "2026-12-17T22:06:55Z",
-    "stars": 36
+    "stars": 37
    },
    "summary": "Rust compatibility layer that forks Gimzzy Larp and adds fixes from Vodka, LarpCity and MiniXS, each behind its own switch. It reports in-game play with saves, DLSS and frame generation on an RTX 5060 Ti 8 GB.",
    "target": "GTA VI only",
@@ -5151,11 +5151,11 @@
    "repo": "VictoryX-dev/Revive",
    "stats": {
     "archived": false,
-    "commits7d": 41,
+    "commits7d": 35,
     "createdAt": "2026-12-03T01:14:34Z",
-    "forks": 8,
+    "forks": 9,
     "missing": false,
-    "openIssues": 102,
+    "openIssues": 110,
     "pushedAt": "2026-12-16T11:43:07Z",
     "stars": 64
    },
@@ -5262,8 +5262,8 @@
     "createdAt": "2026-12-03T15:53:58Z",
     "forks": 0,
     "missing": false,
-    "openIssues": 36,
-    "pushedAt": "2026-12-20T09:04:21Z",
+    "openIssues": 27,
+    "pushedAt": "2026-12-20T14:29:20Z",
     "stars": 3
    },
    "summary": "A large C++ compatibility layer for Xbox Series games with a PE loader, GDK shims, D3D12.X translation and a shader lifter. Its README says no game runs yet. All testing uses homemade test programs.",
@@ -5365,11 +5365,11 @@
    "repo": "VictoryX-dev/Revive",
    "stats": {
     "archived": false,
-    "commits7d": 41,
+    "commits7d": 35,
     "createdAt": "2026-12-03T01:14:34Z",
-    "forks": 8,
+    "forks": 9,
     "missing": false,
-    "openIssues": 102,
+    "openIssues": 110,
     "pushedAt": "2026-12-16T11:43:07Z",
     "stars": 64
    },
@@ -5419,13 +5419,13 @@
    "repo": "RedLightDOWN/VIvidia",
    "stats": {
     "archived": false,
-    "commits7d": 43,
+    "commits7d": 44,
     "createdAt": "2026-11-28T11:15:29Z",
     "forks": 1,
     "missing": false,
     "openIssues": 2,
-    "pushedAt": "2026-12-20T06:55:32Z",
-    "stars": 10
+    "pushedAt": "2026-12-20T14:38:14Z",
+    "stars": 11
    },
    "summary": "Rust compatibility layer for Xbox Series executables on Windows D3D12, with a loader, console runtime stubs and an RDNA2-to-DXIL shader recompiler. It posts city-scene benchmarks but never names the game being run.",
    "target": "Any Xbox Series game",
@@ -5576,7 +5576,7 @@
    "name": "Ravana",
    "provenOn": null,
    "readmeChangedAt": "2026-12-20",
-   "readmeSha": "d993b64825e4091eb9212e94837ba24f5b01c644e6859f9082f42c108105269f",
+   "readmeSha": "269d9e3988596a6becdf25602f23afc7c54f5466233d67611f6c4acded9cce72",
    "repo": "iamsandakelum/ravana",
    "stats": {
     "archived": false,
@@ -5585,7 +5585,7 @@
     "forks": 1,
     "missing": false,
     "openIssues": 0,
-    "pushedAt": "2026-12-20T02:01:38Z",
+    "pushedAt": "2026-12-20T13:27:30Z",
     "stars": 5
    },
    "summary": "Rust compatibility layer that runs one unnamed Xbox Series game natively on Windows. It claims the story is playable at 20\u201330 fps on an RTX 5070 laptop, with DLSS, ray tracing and keyboard/mouse support.",
@@ -5915,13 +5915,14 @@
    "reason": "Copies can be quietly modified to bundle malware. Only use the original repositories linked in the race above."
   },
   {
-   "count": 3,
+   "count": 4,
    "id": "auto-download-lures",
    "label": "",
    "members": [
     "voidharbor/gta6-unlocked",
     "Jamesn20202/GTA6-stable-pc-port",
-    "dev-eds/unlocked-garage"
+    "dev-eds/unlocked-garage",
+    "DiplomatPipe68/gta6-pc-version-port"
    ],
    "pattern": "Repos promising downloads or installers",
    "reason": "Name matches a download-lure pattern. Flagged automatically by the scout."
@@ -5939,6 +5940,62 @@
   }
  ],
  "headlines": [
+  {
+   "date": "2026-12-20T15:13:50.000Z",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1USkw5YjVhNkJaZlJ2U1FxZ2pPWERDZTZwSmZBaWJpUEI5R1VQSXZrMmExT3lteGdNVHRsX1VBRDFvSS1fUXJQOTZ2NEZNb2FWSXBobUtJaklTRFFiLTM2ek1UcU1TQTZlbC1HclRB?oc=5",
+   "outlet": "GameRant",
+   "title": "New GTA 6 Online Details Leaked",
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-20T14:02:55.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXFldWRJNk1sQUpsOXlsM2ZoWDZMNU1VTjlaUDg4Rk9fLUk4VG9IR1hvSHRwY1piU1V6T1QwaUUzaGEzMUNPTXJmRU15cnY5c2RCN19zMVVPZ1l6Tk45VDFaSjNaalplMnFHaXJRV0NfbGxackZtbm52WG9fenJWYmRLY0R5OG9Jb1lCajM0aTBWOWo0M1A2RXFzeWw5Z3FhX0Q4?oc=5",
+   "outlet": "shattered.io",
+   "title": "GTA 6 PC Port: 1 DMCA Notice, 0 Confirmed C&D Letters",
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-20T13:17:50.000Z",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3BtTnYxOV9LZ05ZdTVRd3BoZ0h0LTlXODBpcnVMY2xlMUk5VzE3NWVXbDFwMWJhakhEZ2pLeUgta0FtWWJtOWlVeEpZeXBqc05Ta1FSNGMwSGlHLUZ1WHJ6RXhVdmdCRXh6Zkx1bm5aQjNFOVcyM0FzUTFTWk1WSQ?oc=5",
+   "outlet": "VICE",
+   "title": "GTA 6 PC Release Date Rumor Surfaces Over PS5 Controller Leak",
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-20T12:54:35.000Z",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wUHV2NmRZa2s5akZjdzJ2SVpLQm5sTzlkRXV6dTJvUEUzSlBtM1ZCX2xJSHBJVGxoN1dyVkRUYlM1a1lJZU1ub09TSDhLZmNjeDgwanBRQURINVpTSWFaYklFQkc2Tng4V285LVMtSE5zUUE5aDMzVi1hMlY?oc=5",
+   "outlet": "mobidevices.com",
+   "title": "GTA 6 on PC gets PS5 Pro-level graphics",
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-20T12:42:45.000Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkd6dHRqZmx6RkVLVGYxVmIxeVE2LXp6TGo4eDBLTmRUMl9BVFlOV0FsNGFjU1VaMHpEYm40SGVSLWpUdjh1eTlpRkg1NUFieGlReEpXMk8wOXBUNFJFcTB3bDdiT1U5a2lFbE83VXg5MC1KN1FhRERJckpLV1h4X0gxT0JhUTVDZWR5UzNFMGx2SEdMOFdjWml1X282Yk4zaEp0RThTUFRBb3N0?oc=5",
+   "outlet": "www.kotaworld.it",
+   "title": "What is VODKA for GTA 6 and how does it work? Unofficial port to PC",
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-20T12:32:55.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85U01jd1FoTVRZSE5ocDlzMG16UjV3aFBGdHh6cEk0MHZzQlNFNkVkOXZlbGVsQ2V4NnhGU2ZYWXdsYXRmbDdfaVZtUHdzOEVrMHkzYWdIdnlIT051TnFXRA?oc=5",
+   "outlet": "International Business Times",
+   "title": "GTA 6 PC Port Crackdown Intensifies as Take-Two Sends Cease-and-Desist Letters",
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-20T12:10:00.000Z",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQMmRJVDd5RzVmejhVWjYxaGx3ZWpfajBvdXNDbVB3TmNNVmRmWG9UV0VBUW9pSUp1V2FMNkNZejR1M0VuTW9LUC02czhONUlmdk5OUkhzc3BJVmRybUxkZHpGVS1ISDhhcG9aRm1PbUYxRllSVld0ZUpSZDVraWQtaVdiemFhZFVvQnozQUxfLUFiUmJLbXZiODZ4YUhFamI4aXpsR2xFVUxMc28tb3FGTjh4U1JhSEkwbjNWYmp4c1RKQlFuQk9TbEdVTnFxM3RCZWc2OHFaWnljUkxjUEQzNTJkbUl5alUtbXNKYzFRY2NJRkhyNjVudDFqczhUMTNrdnlkelNKRmEtT19QLTZiN3RjNUZ3b1huMDRWZDQwcy1yMFlVNkE4SFlqTlFxYWxRWEI3bA?oc=5",
+   "outlet": "Tom's Hardware",
+   "title": "Unofficial GTA 6 Linux port clears 30 FPS \u2014 could let gamers play the game on handhelds before the official Rockstar release, project marked 97.2% playable",
+   "via": "Google News"
+  },
+  {
+   "date": "2026-12-20T11:21:12.000Z",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QR2F4R2Y0QXJSOFF5cFozaXFmRWZFWnZHX3J1M3p2bGxBbXB3RWo2MTZDWnhwSWxiWUV1dHpJNmpzSHNiRjNsT0JxVlNhUERIcjFyUVlLQXJ1VWU1LUN3Y3NDSENoNmtVV0tES0o2M2o?oc=5",
+   "outlet": "ScreenRant",
+   "title": "GTA 6 PC Release Gets Official Update In Legal Action Against Unofficial Ports",
+   "via": "Google News"
+  },
   {
    "date": "2026-12-20T08:19:59.000Z",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQREdVYktFUC1IcXRnQTFaa2I1dlgxaDhLLXo2X2ZxSmQ0UFBLdmdPVVZRQ3R2dnhOQ0dVc2swZlpTdzlQSm0ycXFzQ0VDUk5UWlYwX1lwRXk5cTA1eC0xQUIxcjR6NVJaV2NhVFIzaVFaMDVfVmxNdGdfRUVVVlFNaWs3MDBFeDA3N3pYWUQ0cFRtT005SVNVRGRiRWItdw?oc=5",
@@ -6091,62 +6148,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLVZCcVBQbFFkVzViQVgxX29fcmZGUjUwZDIyODl3eXUyb0hNMUZnUUNCME9McmJUd2pIM1V3SU1obWRvME96LWVRVkRFeFRnc1VaaEJPUHRzeVhwYXJMcVg4Q1BfZU9zc3lGd2IwM3UxczVFTGt3Mko2Q3Y3OWdTanA1Ty1EZDEtdkpTYkczMGxSbDNX?oc=5",
    "outlet": "MakeUseOf",
    "title": "I tried running GTA 6 on a PC without a dedicated graphics card",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-18T21:17:19.000Z",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbF83djlVMjlOdl8tXzBkWWN4RHZ4VmU1ckRtU3ozT3lxVFZJX2tYYWQ1S29WX2pFY1FfbG9LcnRfNWp4OXVGc3J0NzNfU1JxdzBOWGpkdzd0UTd6XzRXT2pucU5vZDBCSDdydFEyWDJsVTloVnlnbEZqdnVKQVlGZUVmMkw?oc=5",
-   "outlet": "Yahoo Tech",
-   "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-18T20:21:08.000Z",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-   "outlet": "Huntress",
-   "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-18T18:30:03.000Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamdxamZJbThoT2pWU0pQMTROZE14cnZVMVZSTnJrS0l2SUtqU0E1UzlYS0lVMmtuY25rM3dFRmhiYTFXb0J3TVBNZWxKSThtRDF2UkNHMjhZTEFBajhFOXhGMDcyNzhlZFZ3aDhPQmVzUG1DRlpBVjNPNi14UTYwbmtMQkp3bkxDZGcxYmdVdk52Z2h1eGJoekJJTTFROWZZTlBsa0pyaFM1bnVyY0xOYTJWRFlsNGp4Yk9TR0plNUV6QQ?oc=5",
-   "outlet": "Kotaku",
-   "title": "GTA 6\u2032 s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-18T18:30:00.000Z",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBva0FJZUlBVml1QzRHTnRWRkNuZXFyMjNkclViYTFoX2pNTmhtS2FpTS1mT3BLR0Rzb1VVUnV6bXNhLTZLOFBaLWJtX0ZYaXY5VUlXZzBWQUhrLXRyQXhMcGMxMDNKVFU?oc=5",
-   "outlet": "HotHardware",
-   "title": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-18T17:54:52.000Z",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0tfYkdUcmRESWE0OWlMQjBmWWRGeUhjWXVlM2Fwcll2TzM4YjcwVXM3U2F5UTJnNTJQUEQyblZkQURsU1pKMHl3YURjNy1BOGhaSFd6STNPc3JFZDBzektKUE51NUtMalhNS0RqQXdSc1huN1NrdTRZVXNpWmlEM3J5YXYzaHlURXptNngxdDRYRmpKRDg4UkxxYVJwaTlocFhIYnpXSGxUdzViekp1RHRyX3VTRTlWUzNRempqVVlTMzZtY2M4?oc=5",
-   "outlet": "GamesRadar+",
-   "title": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-18T17:37:19.000Z",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQanVnTlA1VWJkSXZsckNEdnBRWUI5LWdlanVsS1Z3N3NjZHZOb3dGbUVUNlBSUHFwRkFnVmlMVTFIU1lCNmpuNzZRd1VIaXk2VG0zeEcydERxNFRzcDRleGF0NzZCeF9oR3BpQWFJcnBsNjF3RDg0X1U5LWdoOGFiWExzVWVXdi1BYUt5UFFjcTkwUUU?oc=5",
-   "outlet": "TechJuice",
-   "title": "GTA VI Soundtrack Leak Reveals Classic Country Song for Leonida",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-18T14:40:00.000Z",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeWQtdmVKV1ZUOFh4c0VrNTJzaUdSMVVSQVh1RXJWYkNrbnhtN05zekFYV2lzWnRrNmlFVmFObjNST1pPeDZNWWZ5cFI2TmJqMnoxRGFPU2VwM3I5VE9fZ3ZCOU1wLUpxRTFJMzlQZFUtWkdvdVlsWTRoZVdLZDl6ZWtfQTZScHFTU1lFWjJWUXhBZE94RG1udUNZb2E2cXhBUzZ1dQ?oc=5",
-   "outlet": "dev.ua",
-   "title": "Unofficial PC port of GTA VI launched on 10-year-old GeForce GTX 1060: with FSR 3 the game delivers up to 50 FPS",
-   "via": "Google News"
-  },
-  {
-   "date": "2026-12-18T14:38:19.000Z",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMlBVanUtS2wySFVaOWk5aFBhZFJNNjJzTElWYW0tUF9yaW5wb1JxREE0M1ljbDZnTFFHU3pHXzlIMFlVVG9XOENwTEQzenF2MDBnMGVKa3BlczNqU19YVUx2Vkk1QUlfeEJUcnhsUnF4OFdyRkxnSnVGZ01jdGtwQldFa3pGS09qdGNOdEZuajVfdGlIUkUxcXJNWThIM2hpdFUwUWJSek80NjZDRC13WkgwV2JTQURtR3NiZDN0MUtCZw?oc=5",
-   "outlet": "GameGPU",
-   "title": "An enthusiast compared four versions of the GTA VI port on a Ryzen 7 7800X3D and GeForce RTX 5070.",
    "via": "Google News"
   }
  ],
@@ -7585,11 +7586,11 @@
    "gta 6 emulator",
    "xbox series emulator"
   ],
-  "lastDmcaCheck": "2026-12-20T09:17:19.473Z",
+  "lastDmcaCheck": "2026-12-20T15:17:02.683Z",
   "lastEditorRun": "2026-11-26T09:13:40.493Z",
   "lastNewsRun": "2026-12-20T09:21:47.374Z",
-  "lastRun": "2026-12-20T09:17:19.473Z",
-  "lastSummary": "48 refreshed, 0 READMEs changed, 160 new candidates, 0 flagged, 12 reviewed by Claude, 0 news stories.",
+  "lastRun": "2026-12-20T15:17:02.683Z",
+  "lastSummary": "48 refreshed, 0 READMEs changed, 162 new candidates, 1 flagged, 12 reviewed by Claude.",
   "queries": [
    "scarlett xbox created:>={since}",
    "xbox series windows created:>={since}",
@@ -7729,7 +7730,7 @@
    "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
    "stats": {
     "pushedAt": "2026-12-19T17:47:39Z",
-    "stars": 1271
+    "stars": 1277
    }
   },
   {
@@ -7885,5 +7886,5 @@
    }
   }
  ],
- "updated": "2026-12-20T09:17:19.473Z"
+ "updated": "2026-12-20T15:17:02.683Z"
 }
