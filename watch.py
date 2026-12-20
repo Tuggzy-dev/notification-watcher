@@ -100,8 +100,16 @@ def notify(title, body):
     urllib.request.urlopen(req, timeout=30)
 
 
+def full_board(scores):
+    ranked = sorted(scores, key=lambda i: (-scores[i]["score"], -scores[i]["testers"]))
+    lines = [f"{n}. {scores[i]['name']}: {scores[i]['score']}% ({scores[i]['testers']} testers)" for n, i in enumerate(ranked, 1)]
+    return "PortWatch: full board", "\n".join(lines) or "Board is empty right now."
+
+
 def main():
     new = board(fetch())
+    if os.environ.get("FULL") == "true":  # manual "send full board" run
+        notify(*full_board(new))
     if not os.path.exists(STATE):
         top = leader(new)
         msg = f"Leader right now: {new[top]['name']} {new[top]['score']}%" if top else "Board is empty right now."
