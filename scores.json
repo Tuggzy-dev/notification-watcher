@@ -1,0 +1,110 @@
+{
+ "cnf": {
+  "fps": 22.6,
+  "name": "LarpCity",
+  "render": 0.84,
+  "repo": "larpcity/larp",
+  "rt": "on",
+  "score": 85.7,
+  "testers": 847
+ },
+ "darlinglucia": {
+  "fps": 26.3,
+  "name": "DarlingLucia",
+  "render": 0.89,
+  "repo": "Praisser/DarlingLucia",
+  "rt": "on",
+  "score": 90.4,
+  "testers": 37
+ },
+ "justcity": {
+  "fps": null,
+  "name": "JustCity",
+  "render": null,
+  "repo": "JustNowaa/JustCity",
+  "rt": "on",
+  "score": 0,
+  "testers": 26
+ },
+ "kelvaroq": {
+  "fps": 21.4,
+  "name": "Kelvaroq",
+  "render": 0.87,
+  "repo": "fablinoo/kelvaroq",
+  "rt": "on",
+  "score": 84.6,
+  "testers": 57
+ },
+ "larp-amd": {
+  "fps": 27.3,
+  "name": "larp-amd",
+  "render": 0.88,
+  "repo": "",
+  "rt": "on",
+  "score": 90.3,
+  "testers": 415
+ },
+ "larp-more-better": {
+  "fps": 28.3,
+  "name": "larp-more-better",
+  "render": 0.87,
+  "repo": "larp-more-better/larp-more-better",
+  "rt": "on",
+  "score": 92.3,
+  "testers": 78
+ },
+ "pengvin": {
+  "fps": 35,
+  "name": "PengVIn",
+  "render": 0.99,
+  "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
+  "rt": "on",
+  "score": 97.2,
+  "testers": 147
+ },
+ "victory-bogdy": {
+  "fps": 29.4,
+  "name": "victory-bogdy",
+  "render": 0.92,
+  "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
+  "rt": "on",
+  "score": 93.7,
+  "testers": 155
+ },
+ "victory-xmem": {
+  "fps": null,
+  "name": "VIctory-xmem",
+  "render": null,
+  "repo": "lobomfz/VIctory-xmem",
+  "rt": "on",
+  "score": 0,
+  "testers": 121
+ },
+ "victoryx": {
+  "fps": 25.7,
+  "name": "ReVive",
+  "render": 0.74,
+  "repo": "VictoryX-dev/Revive",
+  "rt": "on",
+  "score": 86.3,
+  "testers": 42
+ },
+ "vodka": {
+  "fps": 29.4,
+  "name": "vodka",
+  "render": 0.88,
+  "repo": "skuza-oss/vodka",
+  "rt": "on",
+  "score": 93.6,
+  "testers": 828
+ },
+ "vodka-rdna": {
+  "fps": 31.8,
+  "name": "vodka-rdna",
+  "render": 0.82,
+  "repo": "VGLALALA/vodka-rdna",
+  "rt": "on",
+  "score": 92.4,
+  "testers": 115
+ }
+}
