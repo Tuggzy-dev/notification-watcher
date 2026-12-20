@@ -1,4 +1,22 @@
 {
+ "clancy-larp": {
+  "fps": 21.9,
+  "gpu": {
+   "AMD": true,
+   "NVIDIA": true
+  },
+  "mine": true,
+  "name": "clancy-larp",
+  "only": false,
+  "os": {
+   "Windows": true
+  },
+  "render": 0.88,
+  "repo": "ka1qux/clancy-larp",
+  "rt": "on",
+  "score": 86.9,
+  "testers": 49
+ },
  "cnf": {
   "fps": 22.6,
   "gpu": {
@@ -106,7 +124,7 @@
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
   "score": 92.3,
-  "testers": 78
+  "testers": 80
  },
  "pengvin": {
   "fps": 35,
@@ -124,7 +142,7 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 97.2,
-  "testers": 147
+  "testers": 148
  },
  "victory-bogdy": {
   "fps": 29.4,
@@ -199,7 +217,7 @@
   "repo": "skuza-oss/vodka",
   "rt": "on",
   "score": 93.6,
-  "testers": 830
+  "testers": 831
  },
  "vodka-rdna": {
   "fps": 31.9,
