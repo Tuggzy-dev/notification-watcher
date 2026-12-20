@@ -10,19 +10,20 @@ on:
         default: false
 permissions:
   contents: write
+concurrency: watch  # one run at a time, so two runs never push scores.json at once
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Check tracker and notify
+      - uses: actions/checkout@v5
+      - name: Check scores and notify
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           FULL: ${{ inputs.full }}
         run: python3 watch.py
-      - name: Save latest snapshot
+      - name: Save scores
         run: |
           git config user.name "notifier"
           git config user.email "notifier@users.noreply.github.com"
           git add scores.json
-          git diff --cached --quiet || (git commit -m "update snapshot" && git push)
+          git diff --cached --quiet || (git commit -m "update scores" && git push)
