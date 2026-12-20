@@ -1,11 +1,10 @@
-import difflib, json, os, re, urllib.request
+import json, os, urllib.request
 
-URL = "https://portwatch-vi.xyz/data/tracker.json"
-STATE = "last.json"
-TOPIC = os.environ["NTFY_TOPIC"]
-IGNORE = {"updated", "updatedAt", "updated_at", "generated", "generatedAt",
-          "lastUpdated", "last_updated", "fetchedAt", "timestamp"}
-ID_KEYS = ("id", "slug", "name", "title", "repo", "url")
+# The race on the site is scored from community.json (PortWatch Lab), not tracker.json.
+URL = "https://portwatch-vi.xyz/data/community.json"
+STATE = "scores.json"
+MIN_TESTERS = 25  # site's LAB_MIN_TESTERS: below this a mode isn't on the board
+PART_FIELDS = {"perf": ["fps"], "render": ["render"], "memory": ["vramGb", "ramGb"]}
 
 
 def fetch():
@@ -14,102 +13,105 @@ def fetch():
         return json.load(r)
 
 
-def key_for(item, i):
-    if isinstance(item, dict):
-        for k in ID_KEYS:
-            if isinstance(item.get(k), (str, int)):
-                return str(item[k])[:60]
-    return f"#{i}"
+def mode_view(b, mode):
+    """One ray-tracing mode of a build, mirroring the site's modeView/modeCounts. None if it doesn't count."""
+    m = (b.get("modes") or {}).get(mode) or {}
+    if mode == b.get("rt"):
+        v, testers = b, m.get("testers", b.get("testers"))
+    elif m.get("lab"):
+        v, testers = {**b, **m}, m.get("testers")
+    else:  # older runs gave this mode only score/fps/render: memory unknown
+        s = m.get("score")
+        v = {"lab": {"score": s, "playable": isinstance(s, (int, float)) and s >= 30},
+             "gta": {"fps": m.get("fps"), "render": m.get("render")}}
+        testers = m.get("testers")
+    testers = testers or 0
+    lab = v.get("lab") or {}
+    if not isinstance(lab.get("score"), (int, float)) or testers < MIN_TESTERS:
+        return None
+    if lab.get("playable"):  # every part of a Playable score must be measured
+        gta, need = v.get("gta") or {}, v.get("need") or {}
+        for part, fields in PART_FIELDS.items():
+            if not any(isinstance(gta.get(f), (int, float)) for f in fields) and need.get(part) != 0:
+                return None
+    gta = v.get("gta") or {}
+    return {"score": lab["score"], "testers": testers, "fps": gta.get("fps"), "render": gta.get("render"), "rt": mode}
 
 
-def flatten(o, path=""):
+def board(data):
+    """{id: entry} for every build on the race, in its best counting mode."""
     out = {}
-    if isinstance(o, dict):
-        for k, v in o.items():
-            if k in IGNORE:
-                continue
-            out.update(flatten(v, f"{path}/{k}"))
-    elif isinstance(o, list):
-        for i, v in enumerate(o):
-            out.update(flatten(v, f"{path}[{key_for(v, i)}]"))
-    else:
-        out[path] = o
+    for bid, b in (data.get("builds") or {}).items():
+        if (b.get("status") or "testing") != "testing":
+            continue
+        # shortcut: builds just taken off GitHub (tracker.json nukedBuilds) stay here until the Lab's next run, ~15 min.
+        views = [v for v in (mode_view(b, m) for m in ("on", "off")) if v]
+        if views:
+            best = max(views, key=lambda v: (v["score"], v["testers"]))
+            out[bid] = {**best, "name": b.get("name") or bid, "repo": b.get("repo") or ""}
     return out
 
 
-def parse(p):
-    m = re.match(r"^/?([^\[/]+)\[(.+?)\](.*)$", p)
-    if m:
-        section, item, rest = m.groups()
-        return section, item, rest.strip("/").replace("/", " ")
-    return "", p.lstrip("/"), ""
+def leader(scores):
+    return max(scores, key=lambda i: (scores[i]["score"], scores[i]["testers"]), default=None)
 
 
-def item_of(p):
-    return p[: p.index("]") + 1] if "]" in p else p
+def details(e, rank):
+    bits = [f"#{rank}", f"{e['testers']} testers"]
+    if e.get("fps") is not None:
+        bits.append(f"{e['fps']} fps")
+    if e.get("render") is not None:
+        bits.append(f"looks {round(e['render'] * 100)}% like console")
+    bits.append(f"RT {e['rt']}")
+    line, repo = " · ".join(bits), e["repo"]
+    if "/" not in repo:
+        return line
+    return f"{line}\nhttps://{repo}" if "." in repo.split("/")[0] else f"{line}\nhttps://github.com/{repo}"
 
 
-def short(v, n=80):
-    s = str(v)
-    return s if len(s) <= n else s[: n - 3] + "..."
-
-
-def word_diff(a, b):
-    aw, bw = a.split(), b.split()
-    parts = []
-    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, aw, bw).get_opcodes():
-        if tag == "equal":
-            continue
-        o, n = " ".join(aw[i1:i2]), " ".join(bw[j1:j2])
-        parts.append(f"{o} → {n}" if o and n else (f"+ {n}" if n else f"- {o}"))
-    return short("; ".join(parts), 160)
-
-
-def describe(p, old, new):
-    _, item, field = parse(p)
-    name = f"{item} ({field})" if field else item
-    if isinstance(old, str) and isinstance(new, str) and (len(old) > 40 or len(new) > 40):
-        return f"{name}\nChanged: {word_diff(old, new)}\nNow: {short(new, 160)}"
-    return f"{name}: {short(old, 40)} → {short(new, 40)}"
-
-
-def summarize(old, new):
-    a, b = flatten(old), flatten(new)
-    added = sorted({item_of(p) for p in b if p not in a})
-    removed = sorted({item_of(p) for p in a if p not in b})
-    changed = [p for p in b if p in a and a[p] != b[p] and item_of(p) not in added]
-    lines = []
-    for p in added:
-        s, i, _ = parse(p)
-        lines.append(f"NEW in {s}: {i}" if s else f"NEW: {i}")
-    for p in removed:
-        s, i, _ = parse(p)
-        lines.append(f"REMOVED from {s}: {i}" if s else f"REMOVED: {i}")
-    lines += [describe(p, a[p], b[p]) for p in changed]
-    if len(lines) > 12:
-        lines = lines[:12] + [f"...and {len(lines) - 12} more changes"]
-    return lines
+def changes(old, new):
+    """(title, body) for percentage changes and lead changes only; None if nothing worth a ping."""
+    ranked = sorted(new, key=lambda i: (-new[i]["score"], -new[i]["testers"]))
+    rank = {i: n + 1 for n, i in enumerate(ranked)}
+    lines, title = [], None
+    was, now = leader(old), leader(new)
+    if now and now != was:
+        e = new[now]
+        prev = f" (was {old[was]['name']} {old[was]['score']}%)" if was in old else ""
+        title = f"{e['name']} takes the lead ({e['score']}%)"
+        moved = now in old and old[now]["score"] != e["score"]  # its % line below carries the details
+        lines.append(f"🏆 NEW LEADER: {e['name']} {e['score']}%{prev}" + ("" if moved else f"\n{details(e, 1)}"))
+    for i in ranked:
+        if i in old and old[i]["score"] != new[i]["score"]:
+            e, a, b = new[i], old[i]["score"], new[i]["score"]
+            arrow = "📈" if b > a else "📉"
+            lines.append(f"{arrow} {e['name']}: {a}% → {b}% ({b - a:+.1f})\n{details(e, rank[i])}")
+    if not lines:
+        return None
+    return title or (lines[0].split("\n")[0] if len(lines) == 1 else f"PortWatch: {len(lines)} scores changed"), "\n\n".join(lines)
 
 
 def notify(title, body):
     req = urllib.request.Request(
-        f"https://ntfy.sh/{TOPIC}",
+        f"https://ntfy.sh/{os.environ['NTFY_TOPIC']}",
         data=body.encode("utf-8"),
-        headers={"Title": title},
+        headers={"Title": title.encode("ascii", "replace").decode()},  # headers must stay ASCII; emojis go in the body
     )
     urllib.request.urlopen(req, timeout=30)
 
 
 def main():
-    new = fetch()
+    new = board(fetch())
     if not os.path.exists(STATE):
-        notify("PortWatch: tracking started", "You'll get a message here whenever the tracker changes.")
+        top = leader(new)
+        msg = f"Leader right now: {new[top]['name']} {new[top]['score']}%" if top else "Board is empty right now."
+        notify("PortWatch: tracking %", msg + "\nYou'll only hear when a % changes or the lead changes.")
     else:
-        old = json.load(open(STATE, encoding="utf-8"))
-        lines = summarize(old, new)
-        if lines:
-            notify("PortWatch VI updated", "\n".join(lines))
+        msg = changes(json.load(open(STATE, encoding="utf-8")), new)
+        if msg:
+            notify(*msg)
     json.dump(new, open(STATE, "w", encoding="utf-8"), indent=1, sort_keys=True)
 
 
-main()
+if __name__ == "__main__":
+    main()

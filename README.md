@@ -1,2 +1,2 @@
 # notification-watcher
-Send notifications on my phone for every time the site updates.
+Phone notification (ntfy) when a build's % changes on portwatch-vi.xyz or a new build takes the lead. Nothing else.
