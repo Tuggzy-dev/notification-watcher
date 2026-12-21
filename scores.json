@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 22,
+  "fps": 21.6,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -14,14 +14,14 @@
   "render": 0.88,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 87,
-  "testers": 53
+  "score": 86.6,
+  "testers": 54
  },
  "cnf": {
-  "fps": 22.7,
+  "fps": 23.6,
   "gpu": {
    "AMD": true,
-   "Intel": false,
+   "Intel": true,
    "NVIDIA": true
   },
   "mine": true,
@@ -31,14 +31,14 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.84,
+  "render": 0.85,
   "repo": "larpcity/larp",
   "rt": "on",
-  "score": 86.2,
+  "score": 87.3,
   "testers": 852
  },
  "darlinglucia": {
-  "fps": 26.5,
+  "fps": 26.6,
   "gpu": {
    "NVIDIA": true
   },
@@ -51,8 +51,25 @@
   "render": 0.91,
   "repo": "Praisser/DarlingLucia",
   "rt": "on",
-  "score": 92.1,
-  "testers": 39
+  "score": 92,
+  "testers": 40
+ },
+ "gimmzy": {
+  "fps": null,
+  "gpu": {
+   "NVIDIA": true
+  },
+  "mine": true,
+  "name": "Gimmzy",
+  "only": false,
+  "os": {
+   "Windows": true
+  },
+  "render": null,
+  "repo": "",
+  "rt": "on",
+  "score": 3,
+  "testers": 63
  },
  "justcity": {
   "fps": null,
@@ -73,7 +90,7 @@
   "testers": 26
  },
  "kelvaroq": {
-  "fps": 21.6,
+  "fps": 21.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -84,14 +101,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.88,
+  "render": 0.87,
   "repo": "fablinoo/kelvaroq",
   "rt": "on",
-  "score": 85,
+  "score": 84.6,
   "testers": 59
  },
  "larp-amd": {
-  "fps": 27.5,
+  "fps": 27.7,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -106,11 +123,11 @@
   "render": 0.86,
   "repo": "",
   "rt": "on",
-  "score": 90,
+  "score": 90.2,
   "testers": 416
  },
  "larp-more-better": {
-  "fps": 28.9,
+  "fps": 28.4,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -121,14 +138,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.89,
+  "render": 0.9,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 93.4,
-  "testers": 87
+  "score": 93.2,
+  "testers": 95
  },
  "palmline": {
-  "fps": 22.3,
+  "fps": 22.7,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -139,10 +156,10 @@
   "os": {
    "Windows": true
   },
-  "render": 0.82,
+  "render": 0.83,
   "repo": "DismalWraps/Palmline",
   "rt": "on",
-  "score": 84.4,
+  "score": 85.1,
   "testers": 25
  },
  "pengvin": {
@@ -161,10 +178,28 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 97.2,
-  "testers": 164
+  "testers": 176
+ },
+ "tequila": {
+  "fps": 25.2,
+  "gpu": {
+   "AMD": true,
+   "NVIDIA": true
+  },
+  "mine": true,
+  "name": "tequila",
+  "only": false,
+  "os": {
+   "Windows": true
+  },
+  "render": 0.84,
+  "repo": "neon-agi/tequila",
+  "rt": "on",
+  "score": 87.7,
+  "testers": 25
  },
  "victory-bogdy": {
-  "fps": 30.3,
+  "fps": 30.2,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -180,7 +215,7 @@
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
   "score": 93.3,
-  "testers": 158
+  "testers": 159
  },
  "victory-xmem": {
   "fps": null,
@@ -201,7 +236,7 @@
   "testers": 121
  },
  "victoryx": {
-  "fps": 24.5,
+  "fps": 25.9,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -216,11 +251,11 @@
   "render": 0.74,
   "repo": "VictoryX-dev/Revive",
   "rt": "on",
-  "score": 85.4,
+  "score": 86.5,
   "testers": 42
  },
  "vodka": {
-  "fps": 30.2,
+  "fps": 30.4,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -232,11 +267,11 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.88,
+  "render": 0.87,
   "repo": "skuza-oss/vodka",
   "rt": "on",
-  "score": 94.1,
-  "testers": 854
+  "score": 93.8,
+  "testers": 872
  },
  "vodka-rdna": {
   "fps": 31.9,
@@ -255,6 +290,6 @@
   "repo": "VGLALALA/vodka-rdna",
   "rt": "on",
   "score": 93.3,
-  "testers": 119
+  "testers": 120
  }
 }
