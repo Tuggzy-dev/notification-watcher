@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 21.4,
+  "fps": 20.9,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -11,14 +11,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.88,
+  "render": 0.87,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 86.4,
-  "testers": 51
+  "score": 85.7,
+  "testers": 53
  },
  "cnf": {
-  "fps": 23.3,
+  "fps": 23.8,
   "gpu": {
    "AMD": true,
    "Intel": true,
@@ -31,14 +31,14 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.84,
+  "render": 0.86,
   "repo": "larpcity/larp",
   "rt": "on",
-  "score": 86.7,
-  "testers": 851
+  "score": 87.4,
+  "testers": 853
  },
  "kelvaroq": {
-  "fps": 21.9,
+  "fps": 22,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -52,11 +52,11 @@
   "render": 0.9,
   "repo": "fablinoo/kelvaroq",
   "rt": "on",
-  "score": 85.9,
-  "testers": 57
+  "score": 86.4,
+  "testers": 58
  },
  "larp-more-better": {
-  "fps": 29.3,
+  "fps": 29.1,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -70,8 +70,8 @@
   "render": 0.92,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 96,
-  "testers": 115
+  "score": 95.8,
+  "testers": 124
  },
  "pengvin": {
   "fps": 36,
@@ -89,10 +89,10 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 97.2,
-  "testers": 188
+  "testers": 192
  },
  "victory-bogdy": {
-  "fps": 30.4,
+  "fps": 30.2,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -104,14 +104,14 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.91,
+  "render": 0.93,
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
-  "score": 94.1,
-  "testers": 154
+  "score": 94.4,
+  "testers": 155
  },
  "victoryx": {
-  "fps": 25.5,
+  "fps": 26.3,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -123,14 +123,14 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.8,
+  "render": 0.82,
   "repo": "VictoryX-dev/Revive",
   "rt": "on",
-  "score": 87.7,
+  "score": 88.6,
   "testers": 38
  },
  "vodka": {
-  "fps": 30.2,
+  "fps": 30.1,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -146,7 +146,7 @@
   "repo": "skuza-oss/vodka",
   "rt": "on",
   "score": 94.1,
-  "testers": 891
+  "testers": 904
  },
  "vodka-rdna": {
   "fps": 32.1,
@@ -165,6 +165,6 @@
   "repo": "VGLALALA/vodka-rdna",
   "rt": "on",
   "score": 92.4,
-  "testers": 114
+  "testers": 115
  }
 }
