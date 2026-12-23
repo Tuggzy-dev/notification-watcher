@@ -15,10 +15,10 @@
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
   "score": 85.5,
-  "testers": 54
+  "testers": 55
  },
  "cnf": {
-  "fps": 23.7,
+  "fps": 23.4,
   "gpu": {
    "AMD": true,
    "Intel": true,
@@ -31,14 +31,14 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.86,
+  "render": 0.85,
   "repo": "",
   "rt": "on",
-  "score": 87.3,
-  "testers": 853
+  "score": 86.7,
+  "testers": 854
  },
  "kelvaroq": {
-  "fps": 22.3,
+  "fps": 22.2,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -52,8 +52,8 @@
   "render": 0.9,
   "repo": "fablinoo/kelvaroq",
   "rt": "on",
-  "score": 86.7,
-  "testers": 58
+  "score": 86.6,
+  "testers": 59
  },
  "kestrel-next": {
   "fps": null,
@@ -74,7 +74,7 @@
   "testers": 33
  },
  "larp-more-better": {
-  "fps": 28.6,
+  "fps": 28.4,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -88,11 +88,11 @@
   "render": 0.92,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 94.9,
-  "testers": 129
+  "score": 94.6,
+  "testers": 136
  },
  "pengvin": {
-  "fps": 36,
+  "fps": 36.1,
   "gpu": {
    "AMD": true,
    "NVIDIA": false
@@ -107,7 +107,7 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 97.2,
-  "testers": 195
+  "testers": 199
  },
  "victory-bogdy": {
   "fps": 30.1,
@@ -122,14 +122,14 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.92,
+  "render": 0.9,
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
-  "score": 94.1,
-  "testers": 157
+  "score": 93.8,
+  "testers": 158
  },
  "victoryx": {
-  "fps": 26.1,
+  "fps": 25.8,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -144,11 +144,11 @@
   "render": 0.81,
   "repo": "VictoryX-dev/Revive",
   "rt": "on",
-  "score": 88.3,
-  "testers": 38
+  "score": 88,
+  "testers": 39
  },
  "vodka": {
-  "fps": 29.9,
+  "fps": 30,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -163,8 +163,8 @@
   "render": 0.88,
   "repo": "",
   "rt": "on",
-  "score": 94,
-  "testers": 915
+  "score": 94.1,
+  "testers": 918
  },
  "vodka-rdna": {
   "fps": 32.1,
