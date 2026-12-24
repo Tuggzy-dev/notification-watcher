@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 21.1,
+  "fps": 21,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -14,11 +14,11 @@
   "render": 0.87,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 85.9,
+  "score": 85.8,
   "testers": 55
  },
  "cnf": {
-  "fps": 23.4,
+  "fps": 23.3,
   "gpu": {
    "AMD": true,
    "Intel": true,
@@ -34,7 +34,7 @@
   "render": 0.85,
   "repo": "",
   "rt": "on",
-  "score": 86.7,
+  "score": 87,
   "testers": 854
  },
  "darlinglucia": {
@@ -91,7 +91,7 @@
   "testers": 33
  },
  "larp-more-better": {
-  "fps": 28.3,
+  "fps": 28.1,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -105,11 +105,11 @@
   "render": 0.9,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 93.9,
-  "testers": 149
+  "score": 93.7,
+  "testers": 153
  },
  "pengvin": {
-  "fps": 36.3,
+  "fps": 36.4,
   "gpu": {
    "AMD": true,
    "NVIDIA": false
@@ -120,14 +120,14 @@
   "os": {
    "Linux": true
   },
-  "render": 0.99,
+  "render": 1,
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
-  "score": 97.2,
-  "testers": 208
+  "score": 97.5,
+  "testers": 211
  },
  "tequila": {
-  "fps": 24.4,
+  "fps": 24.3,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -141,11 +141,11 @@
   "render": 0.89,
   "repo": "neon-agi/tequila",
   "rt": "on",
-  "score": 89.2,
+  "score": 89.1,
   "testers": 28
  },
  "victory-bogdy": {
-  "fps": 29.4,
+  "fps": 29.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -161,10 +161,10 @@
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
   "score": 94.1,
-  "testers": 161
+  "testers": 163
  },
  "victoryx": {
-  "fps": 25.9,
+  "fps": 26.1,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -195,11 +195,11 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.87,
+  "render": 0.88,
   "repo": "",
   "rt": "on",
-  "score": 93.7,
-  "testers": 939
+  "score": 93.9,
+  "testers": 943
  },
  "vodka-rdna": {
   "fps": 32.5,
@@ -217,7 +217,25 @@
   "render": 0.84,
   "repo": "",
   "rt": "on",
-  "score": 92.2,
-  "testers": 117
+  "score": 91.4,
+  "testers": 118
+ },
+ "yotikz": {
+  "fps": 25,
+  "gpu": {
+   "AMD": true,
+   "NVIDIA": true
+  },
+  "mine": true,
+  "name": "yotikz",
+  "only": false,
+  "os": {
+   "Windows": true
+  },
+  "render": 0.86,
+  "repo": "Kosko4578/yotikz",
+  "rt": "on",
+  "score": 85.8,
+  "testers": 50
  }
 }
