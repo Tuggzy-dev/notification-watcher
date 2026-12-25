@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 21.4,
+  "fps": 22,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -14,11 +14,11 @@
   "render": 0.87,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 86.1,
+  "score": 86.7,
   "testers": 57
  },
  "cnf": {
-  "fps": 23.1,
+  "fps": 23.4,
   "gpu": {
    "AMD": true,
    "Intel": true,
@@ -34,11 +34,11 @@
   "render": 0.84,
   "repo": "",
   "rt": "on",
-  "score": 86.6,
+  "score": 86.8,
   "testers": 855
  },
  "darlinglucia": {
-  "fps": 25.1,
+  "fps": 24.9,
   "gpu": {
    "NVIDIA": true
   },
@@ -51,29 +51,11 @@
   "render": 0.93,
   "repo": "Praisser/DarlingLucia",
   "rt": "on",
-  "score": 90.5,
+  "score": 90.3,
   "testers": 38
  },
- "darner": {
-  "fps": null,
-  "gpu": {
-   "AMD": false,
-   "NVIDIA": true
-  },
-  "mine": true,
-  "name": "Darner",
-  "only": false,
-  "os": {
-   "Windows": true
-  },
-  "render": null,
-  "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
-  "rt": "on",
-  "score": 3,
-  "testers": 168
- },
  "kelvaroq": {
-  "fps": 22.7,
+  "fps": 22.4,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -87,7 +69,7 @@
   "render": 0.9,
   "repo": "fablinoo/kelvaroq",
   "rt": "on",
-  "score": 87,
+  "score": 86.7,
   "testers": 62
  },
  "kestrel-next": {
@@ -120,17 +102,17 @@
   "os": {
    "Windows": true
   },
-  "render": 0.89,
+  "render": 0.9,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 93.3,
-  "testers": 173
+  "score": 93.6,
+  "testers": 178
  },
  "pengvin": {
   "fps": 36.5,
   "gpu": {
    "AMD": true,
-   "NVIDIA": false
+   "NVIDIA": true
   },
   "mine": false,
   "name": "PengVIn",
@@ -142,10 +124,10 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 97.2,
-  "testers": 221
+  "testers": 223
  },
  "victory-bogdy": {
-  "fps": 29.7,
+  "fps": 30.2,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -160,8 +142,8 @@
   "render": 0.95,
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
-  "score": 95,
-  "testers": 169
+  "score": 95.2,
+  "testers": 170
  },
  "victoryx": {
   "fps": null,
@@ -183,7 +165,7 @@
   "testers": 40
  },
  "vodka-rdna": {
-  "fps": 33.4,
+  "fps": 33.2,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
