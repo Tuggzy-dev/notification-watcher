@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 22,
+  "fps": 22.1,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -14,11 +14,11 @@
   "render": 0.87,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 86.7,
-  "testers": 57
+  "score": 86.9,
+  "testers": 58
  },
  "cnf": {
-  "fps": 23.4,
+  "fps": 23.1,
   "gpu": {
    "AMD": true,
    "Intel": true,
@@ -34,11 +34,11 @@
   "render": 0.84,
   "repo": "",
   "rt": "on",
-  "score": 86.8,
+  "score": 86.6,
   "testers": 855
  },
  "darlinglucia": {
-  "fps": 24.9,
+  "fps": 25,
   "gpu": {
    "NVIDIA": true
   },
@@ -51,11 +51,11 @@
   "render": 0.93,
   "repo": "Praisser/DarlingLucia",
   "rt": "on",
-  "score": 90.3,
+  "score": 90.4,
   "testers": 38
  },
  "kelvaroq": {
-  "fps": 22.4,
+  "fps": 21.8,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -69,7 +69,7 @@
   "render": 0.9,
   "repo": "fablinoo/kelvaroq",
   "rt": "on",
-  "score": 86.7,
+  "score": 86.4,
   "testers": 62
  },
  "kestrel-next": {
@@ -91,7 +91,7 @@
   "testers": 33
  },
  "larp-more-better": {
-  "fps": 27.9,
+  "fps": 27.8,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -105,11 +105,11 @@
   "render": 0.9,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 93.6,
-  "testers": 178
+  "score": 93.5,
+  "testers": 179
  },
  "pengvin": {
-  "fps": 36.5,
+  "fps": 36.1,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -124,10 +124,10 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 97.2,
-  "testers": 223
+  "testers": 225
  },
  "victory-bogdy": {
-  "fps": 30.2,
+  "fps": 30.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -142,8 +142,8 @@
   "render": 0.95,
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
-  "score": 95.2,
-  "testers": 170
+  "score": 94.5,
+  "testers": 172
  },
  "victoryx": {
   "fps": null,
@@ -165,7 +165,7 @@
   "testers": 40
  },
  "vodka-rdna": {
-  "fps": 33.2,
+  "fps": 33.3,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -177,10 +177,10 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.82,
+  "render": 0.81,
   "repo": "",
   "rt": "on",
-  "score": 90.8,
+  "score": 90.6,
   "testers": 118
  }
 }
