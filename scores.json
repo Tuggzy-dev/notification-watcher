@@ -16,11 +16,11 @@
   "render": null,
   "repo": "",
   "rt": "on",
-  "score": 3,
-  "testers": 74
+  "score": 27,
+  "testers": 73
  },
  "coroq": {
-  "fps": 26.8,
+  "fps": 27.7,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -31,14 +31,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.93,
+  "render": 0.91,
   "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
   "rt": "on",
-  "score": 92.5,
-  "testers": 74
+  "score": 92.4,
+  "testers": 76
  },
  "darner": {
-  "fps": 27.3,
+  "fps": 26.7,
   "gpu": {
    "NVIDIA": true
   },
@@ -48,11 +48,11 @@
   "os": {
    "Windows": true
   },
-  "render": 0.95,
+  "render": 0.93,
   "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
   "rt": "on",
-  "score": 92.7,
-  "testers": 52
+  "score": 91.6,
+  "testers": 54
  },
  "kelvaroq": {
   "fps": null,
@@ -73,7 +73,7 @@
   "testers": 64
  },
  "larp-more-better": {
-  "fps": 28.4,
+  "fps": 28,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -84,11 +84,11 @@
   "os": {
    "Windows": true
   },
-  "render": 0.92,
+  "render": 0.91,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 94.8,
-  "testers": 220
+  "score": 94.1,
+  "testers": 227
  },
  "pengvin": {
   "fps": 36.3,
@@ -106,10 +106,10 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 97.2,
-  "testers": 249
+  "testers": 250
  },
  "recompdev-tequila": {
-  "fps": 26.3,
+  "fps": 26.8,
   "gpu": {
    "NVIDIA": true
   },
@@ -119,14 +119,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.97,
+  "render": 0.96,
   "repo": "recompdev/tequila",
   "rt": "on",
-  "score": 92.9,
-  "testers": 40
+  "score": 93,
+  "testers": 42
  },
  "suspect": {
-  "fps": 26.9,
+  "fps": 26.7,
   "gpu": {
    "NVIDIA": true
   },
@@ -139,8 +139,8 @@
   "render": 0.94,
   "repo": "DKSus17/Suspect",
   "rt": "on",
-  "score": 93.4,
-  "testers": 44
+  "score": 93.2,
+  "testers": 47
  },
  "victory-bogdy": {
   "fps": 31.2,
@@ -157,7 +157,7 @@
   "render": 0.93,
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
-  "score": 94.6,
+  "score": 94.7,
   "testers": 156
  },
  "victoryx": {
@@ -179,7 +179,7 @@
   "testers": 25
  },
  "vodka-rdna": {
-  "fps": 32.6,
+  "fps": 32.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -188,13 +188,12 @@
   "name": "vodka-rdna",
   "only": false,
   "os": {
-   "Linux": true,
    "Windows": true
   },
   "render": 0.81,
   "repo": "",
   "rt": "on",
   "score": 90.6,
-  "testers": 116
+  "testers": 112
  }
 }
