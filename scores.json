@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 39.8,
+  "fps": 26.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -11,33 +11,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.92,
+  "render": 0.89,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 97.2,
-  "testers": 58
- },
- "cnf": {
-  "fps": null,
-  "gpu": {
-   "AMD": true,
-   "NVIDIA": true
-  },
-  "mine": true,
-  "name": "LarpCity",
-  "only": false,
-  "os": {
-   "Linux": true,
-   "Windows": true
-  },
-  "render": null,
-  "repo": "",
-  "rt": "on",
-  "score": 0,
-  "testers": 33
+  "score": 92.1,
+  "testers": 60
  },
  "coroq": {
-  "fps": 28.1,
+  "fps": 28.7,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -48,14 +29,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.89,
+  "render": 0.88,
   "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
   "rt": "on",
-  "score": 93.9,
-  "testers": 81
+  "score": 94.3,
+  "testers": 83
  },
  "darner": {
-  "fps": 29,
+  "fps": 30,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -69,11 +50,11 @@
   "render": 0.9,
   "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
   "rt": "on",
-  "score": 95.3,
-  "testers": 62
+  "score": 96.5,
+  "testers": 67
  },
  "larp-more-better": {
-  "fps": 28.3,
+  "fps": 30.7,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -84,14 +65,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.93,
+  "render": 0.91,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 95.6,
-  "testers": 234
+  "score": 96.9,
+  "testers": 239
  },
  "mandy": {
-  "fps": 29.7,
+  "fps": 28.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -105,11 +86,11 @@
   "render": 0.86,
   "repo": "MandyFR/mandy",
   "rt": "on",
-  "score": 94.8,
-  "testers": 29
+  "score": 93.4,
+  "testers": 30
  },
  "pengvin": {
-  "fps": 37.5,
+  "fps": 39,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -120,14 +101,14 @@
   "os": {
    "Linux": true
   },
-  "render": 0.96,
+  "render": 0.95,
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
-  "score": 98.6,
-  "testers": 274
+  "score": 98.3,
+  "testers": 282
  },
  "suspect": {
-  "fps": 28.1,
+  "fps": 29.3,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -138,14 +119,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.94,
+  "render": 0.93,
   "repo": "DKSus17/Suspect",
   "rt": "on",
-  "score": 95.7,
-  "testers": 100
+  "score": 96.7,
+  "testers": 111
  },
  "victory-bogdy": {
-  "fps": 31.1,
+  "fps": 32,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -160,10 +141,10 @@
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
   "score": 96.5,
-  "testers": 169
+  "testers": 165
  },
  "vodka-continued": {
-  "fps": 29.4,
+  "fps": 30,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -175,10 +156,10 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.91,
+  "render": 0.9,
   "repo": "codefloe.com/ClemEsBot1/vodka-continued",
   "rt": "on",
-  "score": 96.2,
-  "testers": 177
+  "score": 96.5,
+  "testers": 186
  }
 }
