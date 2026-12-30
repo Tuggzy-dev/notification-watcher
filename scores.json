@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 26.5,
+  "fps": 27,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -14,11 +14,11 @@
   "render": 0.86,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 91,
-  "testers": 62
+  "score": 91.6,
+  "testers": 61
  },
  "coroq": {
-  "fps": 28.7,
+  "fps": 29,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -32,8 +32,8 @@
   "render": 0.88,
   "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
   "rt": "on",
-  "score": 94.3,
-  "testers": 85
+  "score": 94.6,
+  "testers": 86
  },
  "darner": {
   "fps": 30,
@@ -51,7 +51,7 @@
   "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
   "rt": "on",
   "score": 96.9,
-  "testers": 69
+  "testers": 70
  },
  "larp-more-better": {
   "fps": 30.7,
@@ -72,7 +72,7 @@
   "testers": 241
  },
  "mandy": {
-  "fps": 28,
+  "fps": 28.7,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -86,11 +86,11 @@
   "render": 0.89,
   "repo": "MandyFR/mandy",
   "rt": "on",
-  "score": 93.8,
+  "score": 94.6,
   "testers": 33
  },
  "pengvin": {
-  "fps": 39,
+  "fps": 39.2,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -105,10 +105,10 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 98.3,
-  "testers": 284
+  "testers": 283
  },
  "suspect": {
-  "fps": 29.6,
+  "fps": 30,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -122,11 +122,11 @@
   "render": 0.93,
   "repo": "DKSus17/Suspect",
   "rt": "on",
-  "score": 97.1,
-  "testers": 120
+  "score": 97.6,
+  "testers": 122
  },
  "victory-bogdy": {
-  "fps": 30.8,
+  "fps": 32,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -137,11 +137,11 @@
   "os": {
    "Windows": true
   },
-  "render": 0.88,
+  "render": 0.89,
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
-  "score": 95.8,
-  "testers": 144
+  "score": 96.2,
+  "testers": 127
  },
  "vodka-continued": {
   "fps": 30,
@@ -160,6 +160,6 @@
   "repo": "codefloe.com/ClemEsBot1/vodka-continued",
   "rt": "on",
   "score": 96.5,
-  "testers": 200
+  "testers": 204
  }
 }
