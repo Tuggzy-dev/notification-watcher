@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 26,
+  "fps": 26.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -11,14 +11,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.9,
+  "render": 0.86,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 91.8,
+  "score": 91,
   "testers": 62
  },
  "coroq": {
-  "fps": 28.4,
+  "fps": 28.7,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -32,8 +32,8 @@
   "render": 0.88,
   "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
   "rt": "on",
-  "score": 93.9,
-  "testers": 84
+  "score": 94.3,
+  "testers": 85
  },
  "darner": {
   "fps": 30,
@@ -54,7 +54,7 @@
   "testers": 69
  },
  "larp-more-better": {
-  "fps": 30.2,
+  "fps": 30.7,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -69,10 +69,10 @@
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
   "score": 96.5,
-  "testers": 242
+  "testers": 241
  },
  "mandy": {
-  "fps": 26.5,
+  "fps": 28,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -83,11 +83,11 @@
   "os": {
    "Windows": true
   },
-  "render": 0.86,
+  "render": 0.89,
   "repo": "MandyFR/mandy",
   "rt": "on",
-  "score": 91,
-  "testers": 32
+  "score": 93.8,
+  "testers": 33
  },
  "pengvin": {
   "fps": 39,
@@ -108,7 +108,7 @@
   "testers": 284
  },
  "suspect": {
-  "fps": 29.3,
+  "fps": 29.6,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -119,14 +119,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.92,
+  "render": 0.93,
   "repo": "DKSus17/Suspect",
   "rt": "on",
-  "score": 96.4,
-  "testers": 119
+  "score": 97.1,
+  "testers": 120
  },
  "victory-bogdy": {
-  "fps": 32,
+  "fps": 30.8,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -137,11 +137,11 @@
   "os": {
    "Windows": true
   },
-  "render": 0.87,
+  "render": 0.88,
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
-  "score": 95.5,
-  "testers": 157
+  "score": 95.8,
+  "testers": 144
  },
  "vodka-continued": {
   "fps": 30,
@@ -160,6 +160,6 @@
   "repo": "codefloe.com/ClemEsBot1/vodka-continued",
   "rt": "on",
   "score": 96.5,
-  "testers": 198
+  "testers": 200
  }
 }
