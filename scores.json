@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 27,
+  "fps": 26,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -14,8 +14,8 @@
   "render": 0.86,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 91.6,
-  "testers": 61
+  "score": 90.4,
+  "testers": 60
  },
  "coroq": {
   "fps": 29,
@@ -33,7 +33,7 @@
   "repo": "rad:z4UZCHMaBaq3yLXwHoG1q5DXVQL5U@seed.radicle.garden",
   "rt": "on",
   "score": 94.6,
-  "testers": 86
+  "testers": 87
  },
  "darner": {
   "fps": 30,
@@ -51,10 +51,10 @@
   "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
   "rt": "on",
   "score": 96.9,
-  "testers": 70
+  "testers": 71
  },
  "larp-more-better": {
-  "fps": 30.7,
+  "fps": 30.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -65,14 +65,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.9,
+  "render": 0.89,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 96.5,
-  "testers": 241
+  "score": 96.2,
+  "testers": 242
  },
  "mandy": {
-  "fps": 28.7,
+  "fps": 28.9,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -86,11 +86,11 @@
   "render": 0.89,
   "repo": "MandyFR/mandy",
   "rt": "on",
-  "score": 94.6,
-  "testers": 33
+  "score": 94.9,
+  "testers": 32
  },
  "pengvin": {
-  "fps": 39.2,
+  "fps": 39.3,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -101,11 +101,11 @@
   "os": {
    "Linux": true
   },
-  "render": 0.95,
+  "render": 0.96,
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
-  "score": 98.3,
-  "testers": 283
+  "score": 98.6,
+  "testers": 284
  },
  "suspect": {
   "fps": 30,
@@ -126,7 +126,7 @@
   "testers": 122
  },
  "victory-bogdy": {
-  "fps": 32,
+  "fps": 31,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -137,11 +137,11 @@
   "os": {
    "Windows": true
   },
-  "render": 0.89,
+  "render": 0.9,
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
-  "score": 96.2,
-  "testers": 127
+  "score": 96.5,
+  "testers": 120
  },
  "vodka-continued": {
   "fps": 30,
