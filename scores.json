@@ -29,14 +29,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.92,
+  "render": 0.91,
   "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
   "rt": "on",
-  "score": 97.2,
-  "testers": 72
+  "score": 96.9,
+  "testers": 73
  },
  "larp-more-better": {
-  "fps": 30,
+  "fps": 30.2,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -51,10 +51,10 @@
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
   "score": 96.2,
-  "testers": 214
+  "testers": 211
  },
  "mandy": {
-  "fps": 35.6,
+  "fps": 35.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -65,14 +65,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.88,
+  "render": 0.87,
   "repo": "MandyFR/mandy",
   "rt": "on",
-  "score": 95.8,
-  "testers": 44
+  "score": 95.5,
+  "testers": 45
  },
  "pengvin": {
-  "fps": 39.6,
+  "fps": 39.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -87,7 +87,7 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 98.6,
-  "testers": 259
+  "testers": 240
  },
  "suspect": {
   "fps": 30,
@@ -102,14 +102,14 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.92,
+  "render": 0.93,
   "repo": "DKSus17/Suspect",
   "rt": "on",
-  "score": 97.2,
-  "testers": 127
+  "score": 97.6,
+  "testers": 130
  },
  "victory-bogdy": {
-  "fps": 32.7,
+  "fps": 33,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -124,10 +124,10 @@
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
   "score": 96.5,
-  "testers": 93
+  "testers": 92
  },
  "vodka-continued": {
-  "fps": 30.3,
+  "fps": 30.6,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -143,7 +143,7 @@
   "repo": "rad:z3jnQhPdrqGfy1WTBNJPwV5q1KvCt@oak.radicle.garden",
   "rt": "on",
   "score": 97.2,
-  "testers": 218
+  "testers": 219
  },
  "wingvin": {
   "fps": 41,
@@ -156,10 +156,10 @@
   "os": {
    "Windows": true
   },
-  "render": 0.92,
+  "render": 0.93,
   "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
   "rt": "on",
-  "score": 97.2,
+  "score": 97.6,
   "testers": 29
  }
 }
