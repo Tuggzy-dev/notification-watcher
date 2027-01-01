@@ -1,6 +1,6 @@
 {
  "clancy-larp": {
-  "fps": 27,
+  "fps": 27.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -11,11 +11,11 @@
   "os": {
    "Windows": true
   },
-  "render": 0.88,
+  "render": 0.89,
   "repo": "ka1qux/clancy-larp",
   "rt": "on",
-  "score": 92.3,
-  "testers": 55
+  "score": 93.2,
+  "testers": 53
  },
  "coroq": {
   "fps": 29,
@@ -47,14 +47,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.9,
+  "render": 0.91,
   "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
   "rt": "on",
-  "score": 96.5,
+  "score": 96.9,
   "testers": 72
  },
  "larp-more-better": {
-  "fps": 30,
+  "fps": 30.3,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -69,10 +69,10 @@
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
   "score": 96.2,
-  "testers": 234
+  "testers": 229
  },
  "mandy": {
-  "fps": 33.5,
+  "fps": 35.2,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -83,10 +83,10 @@
   "os": {
    "Windows": true
   },
-  "render": 0.89,
+  "render": 0.9,
   "repo": "MandyFR/mandy",
   "rt": "on",
-  "score": 96.2,
+  "score": 96.5,
   "testers": 39
  },
  "pengvin": {
@@ -105,7 +105,7 @@
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
   "score": 98.3,
-  "testers": 285
+  "testers": 279
  },
  "suspect": {
   "fps": 30,
@@ -120,14 +120,14 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.92,
+  "render": 0.91,
   "repo": "DKSus17/Suspect",
   "rt": "on",
-  "score": 97.2,
-  "testers": 123
+  "score": 96.9,
+  "testers": 125
  },
  "victory-bogdy": {
-  "fps": 31,
+  "fps": 31.5,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -138,14 +138,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.9,
+  "render": 0.92,
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
-  "score": 96.5,
-  "testers": 103
+  "score": 97.2,
+  "testers": 100
  },
  "vodka-continued": {
-  "fps": 30,
+  "fps": 30.1,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -157,14 +157,14 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.91,
-  "repo": "codefloe.com/ClemEsBot1/vodka-continued",
+  "render": 0.92,
+  "repo": "rad:z3jnQhPdrqGfy1WTBNJPwV5q1KvCt@oak.radicle.garden",
   "rt": "on",
-  "score": 96.9,
-  "testers": 210
+  "score": 97.2,
+  "testers": 213
  },
  "wingvin": {
-  "fps": 37.8,
+  "fps": 39.4,
   "gpu": {
    "AMD": true
   },
@@ -178,6 +178,6 @@
   "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
   "rt": "on",
   "score": 96.9,
-  "testers": 27
+  "testers": 28
  }
 }
