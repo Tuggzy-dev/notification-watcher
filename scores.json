@@ -29,14 +29,14 @@
   "os": {
    "Windows": true
   },
-  "render": 0.91,
+  "render": 0.92,
   "repo": "rad:z3ULDktgDAGeQZNxJa1e6gfoNzFzt@oak.radicle.garden",
   "rt": "on",
-  "score": 96.9,
+  "score": 97.2,
   "testers": 73
  },
  "larp-more-better": {
-  "fps": 30.2,
+  "fps": 30,
   "gpu": {
    "AMD": true,
    "NVIDIA": true
@@ -47,11 +47,11 @@
   "os": {
    "Windows": true
   },
-  "render": 0.89,
+  "render": 0.9,
   "repo": "larp-more-better/larp-more-better",
   "rt": "on",
-  "score": 96.2,
-  "testers": 211
+  "score": 96.5,
+  "testers": 206
  },
  "mandy": {
   "fps": 35.5,
@@ -83,11 +83,11 @@
   "os": {
    "Linux": true
   },
-  "render": 0.96,
+  "render": 0.95,
   "repo": "rad:z2K8fticzSEZb5PF9YDFk2GHY3V3b@iris.radicle.network",
   "rt": "on",
-  "score": 98.6,
-  "testers": 240
+  "score": 98.3,
+  "testers": 228
  },
  "suspect": {
   "fps": 30,
@@ -102,11 +102,11 @@
    "Linux": true,
    "Windows": true
   },
-  "render": 0.93,
+  "render": 0.91,
   "repo": "DKSus17/Suspect",
   "rt": "on",
-  "score": 97.6,
-  "testers": 130
+  "score": 96.9,
+  "testers": 131
  },
  "victory-bogdy": {
   "fps": 33,
@@ -124,7 +124,7 @@
   "repo": "rad:zAcnoYcDAjaT2pVwiEwrtdHZ2DRk@iris.radicle.network",
   "rt": "on",
   "score": 96.5,
-  "testers": 92
+  "testers": 90
  },
  "vodka-continued": {
   "fps": 30.6,
@@ -143,10 +143,10 @@
   "repo": "rad:z3jnQhPdrqGfy1WTBNJPwV5q1KvCt@oak.radicle.garden",
   "rt": "on",
   "score": 97.2,
-  "testers": 219
+  "testers": 221
  },
  "wingvin": {
-  "fps": 41,
+  "fps": 41.2,
   "gpu": {
    "AMD": true
   },
@@ -156,10 +156,10 @@
   "os": {
    "Windows": true
   },
-  "render": 0.93,
+  "render": 0.94,
   "repo": "rad:z3LpR11DDTA6XyYrPfBAXGt4DGCho@oak.radicle.garden",
   "rt": "on",
-  "score": 97.6,
-  "testers": 29
+  "score": 97.9,
+  "testers": 30
  }
 }
